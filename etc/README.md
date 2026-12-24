@@ -2,11 +2,26 @@
 
 *Last updated: 24 December 2026. The "Where things stand" section will age fastest.*
 
+This page is an overview. It includes [one summary of all ten texts](#all-the-texts-in-one-summary). Each text also has a longer write-up:
+
+- [Good's 1965 paper](good_1965.md)
+- [Vinge's 1993 essay](vinge_1993.md)
+- [Chalmers's 2010 paper](chalmers_2010.md)
+- [Aghion, Jones and Jones's 2019 paper](aghion_et_al_2019.md)
+- [Bloom and colleagues' 2020 paper](bloom_et_al_2020.md)
+- [Thorstad's 2024 paper](thorstad_2024.md)
+- [Eth and Davidson's 2025 paper](eth_davidson_2025.md)
+- [Davidson and Houlden's 2025 paper](davidson_houlden_2025.md)
+- [Grace and colleagues' 2025 survey](grace_et_al_2025.md)
+- [Ho and Whitfill's 2025 article](ho_whitfill_2025.md)
+
+A separate page [compares them all](comparison.md).
+
 ## Executive Summary
 
 The technological singularity is a hypothesized point at which technological progress, usually driven by AI, becomes so fast and self-reinforcing that we can't predict what follows. The central argument dates from 1965: if a machine can design better machines, each generation can build a smarter one, producing an "intelligence explosion".
 
-Whether that would happen depends mostly on one question: does each improvement make the next one easier or harder to find? Skeptics point to diminishing returns and physical bottlenecks. Proponents point to AI already taking over parts of AI research. Current estimates fall on both sides of the line, so the question is open.
+Whether that would happen depends mostly on one question: as improvements get harder to find, does AI's research ability grow fast enough to make up for it? Skeptics point to diminishing returns and physical bottlenecks. Proponents point to AI already taking over parts of AI research. Current estimates fall on both sides of the line, and AI researchers are split too, so the question is open.
 
 As of late 2026, AI does a large and growing share of the hands-on work at leading AI labs. Humans still set direction and approve most results, and the sources reviewed here show no self-sustaining loop.
 
@@ -32,9 +47,9 @@ You can accept one and reject the others. When someone says "the singularity is 
 
 > Let an ultraintelligent machine be defined as a machine that can far surpass all the intellectual activities of any man however clever. Since the design of machines is one of these intellectual activities, an ultraintelligent machine could design even better machines; there would then unquestionably be an "intelligence explosion," and the intelligence of man would be left far behind [...]. Thus the first ultraintelligent machine is the last invention that man need ever make, provided that the machine is docile enough to tell us how to keep it under control.
 
-The final condition is often dropped when this is quoted. It is an early statement of what is now called the **alignment problem**: making sure a very capable AI does what we want.
+The final condition is an early statement of what is now called the **alignment problem**: making sure a very capable AI does what we want. It is often dropped when the passage is quoted [18], as it is in Chalmers's paper [6]. Good's paper has its own [write-up](good_1965.md).
 
-**Vernor Vinge (1993).** Vinge, a mathematician and science fiction writer, popularized the term. He wrote that he would "be surprised if this event occurs before 2005 or after 2030" [2].
+**Vernor Vinge (1993).** Vinge, a mathematician and science fiction writer, popularized the term, and wrote: "I'll be surprised if this event occurs before 2005 or after 2030" [2]. The essay has its own [write-up](vinge_1993.md).
 
 **Ray Kurzweil (2005).** Kurzweil's *The Singularity Is Near* predicted that a machine would pass the Turing test (being mistaken for a human in conversation) by 2029, with the singularity around 2045 [4]. He reaffirmed both dates in 2024. His version is a merger, in which human brains connect to computing in the cloud [5].
 
@@ -50,16 +65,18 @@ Researchers often express this as a single number, *r*, the **returns to researc
 
 Here is a toy version. Suppose AI does all the research, better AI means proportionally more research effort, and the first doubling takes 12 months:
 
-| *r* | Months taken by doublings 1 to 6 | Result |
-|---|---|---|
-| 0.7 | 12, 16.2, 21.7, 29.3, 39.4, 53.0 | Slows down |
-| 1.0 | 12, 12, 12, 12, 12, 12 | Steady |
-| 1.2 | 12, 10.7, 9.5, 8.5, 7.6, 6.7 | Speeds up gradually |
-| 2.0 | 12, 8.5, 6.0, 4.2, 3.0, 2.1 | Speeds up sharply |
+| *r* | Effort each doubling takes, compared with the last | Months taken by doublings 1 to 6 | Result |
+|---|---|---|---|
+| 0.7 | 2.7 times | 12, 16.2, 21.7, 29.3, 39.4, 53.0 | Slows down |
+| 1.0 | 2 times | 12, 12, 12, 12, 12, 12 | Steady |
+| 1.2 | 1.8 times | 12, 10.7, 9.5, 8.5, 7.6, 6.7 | Speeds up gradually |
+| 2.0 | 1.4 times | 12, 8.5, 6.0, 4.2, 3.0, 2.1 | Speeds up sharply |
 
-*(Calculated for this document. Each doubling takes 2^(1/r − 1) times as long as the one before.)*
+*(Calculated for this document. Each doubling takes 2^(1/r) times the effort of the one before. By then the AI workforce has doubled, so it takes 2^(1/r − 1) times as long.)*
 
-Small differences in *r* lead to very different futures. For *r* above 1, the formula reaches infinity in finite time, which is a sign that the model has broken down. In reality, something else would run out first.
+Improvements get harder to find in every row, even the ones that speed up. What matters is how much harder. The tipping point is 2: if the next doubling takes less than twice the effort of the last, a doubled AI workforce gets through it faster [17].
+
+Small differences in *r* lead to very different futures. For *r* above 1, the formula reaches infinity in finite time, which is a sign that the model has broken down. In reality, something else would run out first. The table also exaggerates the pace of change. Adding more researchers at once brings smaller and smaller gains, so real progress would speed up or slow down more gently [8].
 
 A useful comparison is PCR, the lab technique for copying DNA. Copies double every cycle, and the early curve looks unstoppable, but then the reagents run out and it flattens. Few people doubt that an AI feedback loop would plateau eventually. The disagreement is over how far it would go first.
 
@@ -68,15 +85,15 @@ A useful comparison is PCR, the lab technique for copying DNA. Copies double eve
 - **Research is work, and AI can do some of it.** Good's argument needs no exotic physics, only machines that are good at designing machines.
 - **Human intelligence is probably not the ceiling.** Chalmers argues it is unlikely that human processing is close to the limits of what is physically possible [6].
 - **AI workers can be copied and sped up.** A human expert takes decades to train. Software can be duplicated as fast as hardware allows.
-- **Some models predict a substantial burst.** A 2025 analysis from the research group Forethought estimated a median *r* of 1.2, with a range of 0.4 to 3.6. It gave about a 60% chance that fully automated AI research would compress more than three years of progress into one, and about 20% for more than ten years. The authors say the results are "significantly influenced by guesswork" [8].
+- **Some models predict a substantial burst.** In a 2025 paper for the research group Forethought, Daniel Eth and Tom Davidson put the chance of an explosion driven by software alone at 30% to 60%, if hardware is frozen and nobody intervenes [17]. The paper has its own [write-up](eth_davidson_2025.md). A follow-up by Davidson and Tom Houlden estimated a median *r* of 1.2, with a range of 0.4 to 3.6. It gave about a 60% chance that fully automated AI research would compress more than three years of progress into one, and about 20% for more than ten years. Its authors say the results are "significantly influenced by guesswork" [8]. It also has a [write-up](davidson_houlden_2025.md).
 
 ## The case for skepticism
 
-- **Ideas get harder to find.** Keeping Moore's Law going (the doubling of chip density about every two years) took more than 18 times as many researchers by the 2010s as in the early 1970s [9]. Philosopher David Thorstad argues that this pattern and others leave the singularity's growth assumptions "undersupported" [10].
-- **The slowest step sets the pace.** If AI makes 90% of a project instant, the whole project is still at most 10 times faster, because the other 10% remains. Economists make a similar point about growth: it may be limited "not by what we do well but rather by what is essential and yet hard to improve" [11].
-- **Physical limits don't care how smart you are.** Chips, energy and experiments take time. Testing an AI idea can require computing power close to that of a full-scale training run [7].
-- **"Intelligence" may not be one dial.** Chalmers notes that his argument assumes intelligence can be measured and compared between systems, which can be questioned [6].
-- **The evidence is thin.** The research group Epoch AI found that estimates of *r* straddle 1 with very large uncertainty, and that the data and models behind them are flawed [7].
+- **Ideas get harder to find.** Keeping Moore's Law going (the doubling of chip density about every two years) took more than 18 times as many researchers by the 2010s as in the early 1970s. Across the US economy, research effort has to double about every 13 years just to keep growth steady [9]. Philosopher David Thorstad argues that patterns like these leave the singularity's growth assumptions "undersupported" [10]. Both papers have write-ups: [Bloom and colleagues](bloom_et_al_2020.md), and [Thorstad](thorstad_2024.md).
+- **The slowest step sets the pace.** If AI makes 90% of a project instant, the whole project is still at most 10 times faster, because the other 10% remains. Economists make a similar point about growth: it may be limited "not by what we do well but rather by what is essential and yet hard to improve" [11]. How tight that limit is depends on whether other kinds of work can stand in for the slow step. The paper has its own [write-up](aghion_et_al_2019.md).
+- **Physical limits don't care how smart you are.** Chips, energy and experiments take time. Testing an AI idea may require computing power close to that of a full-scale training run [7].
+- **"Intelligence" may not be one dial.** Many people doubt that it can be measured and compared between systems. Chalmers takes this seriously, but argues that an explosion needs only some ability that helps to create more of itself, such as programming [6]. The paper has its own [write-up](chalmers_2010.md).
+- **The evidence is thin.** Writing for the research group Epoch AI, Anson Ho and Parker Whitfill estimate *r* in several fields. Their central values run from just under 1 to about 1.9, with wide ranges, and they call the data and models behind such estimates flawed. An appendix adds that a common way of allowing for limited computing power puts all of them below 1 [7]. The article has its own [write-up](ho_whitfill_2025.md).
 
 ## Where things stand (December 2026)
 
@@ -92,12 +109,19 @@ A useful comparison is PCR, the lab technique for copying DNA. Copies double eve
 
 A survey of 2,778 AI researchers, run in October 2023, found [15]:
 
-- A 50% chance by **2047** that unaided machines outperform humans at every task.
-- A 50% chance by **2116** that every occupation is fully automatable.
+- A 50% chance by **2047** that unaided machines could do every task better and more cheaply than people.
+- A 50% chance by **2116** that every occupation could be fully automated.
+- 29% found it likely that AI doing nearly all research could make technology advance over ten times faster within five years. 47% found it unlikely.
 - 68% thought good outcomes were more likely than bad ones.
 - Between 38% and 51%, depending on the wording, gave at least a 10% chance of outcomes as bad as human extinction.
 
-The first two questions sound similar, yet the answers are almost 70 years apart. That suggests these forecasts are soft and sensitive to phrasing.
+These forecasts are soft. The first two questions sound similar, yet the answers are almost 70 years apart, and the authors can't say why. Even the first date depends on how people were asked. For those who had to name a year, it was 17 years away. For those who had to give the odds by a set year, it worked out at 34.
+
+They are also moving. When the survey was repeated in December 2024, the two dates came forward to 2042 and 2098. The median chance given to human extinction, or something similarly bad, rose from 5% to 10% [19].
+
+Extinction still isn't most researchers' main worry. In the 2023 survey, false information topped the list. And when another survey asked more than 4,000 AI researchers for the one thing that worried them most about AI, only 3% named existential risk, such as human extinction [20].
+
+The 2023 survey has its own [write-up](grace_et_al_2025.md).
 
 Opinion also varies by workplace. In interviews with 25 leading researchers in 2025, 20 named the automation of AI research as one of the most severe and urgent AI risks. Academics were more skeptical of explosive growth than researchers at the leading labs [16].
 
@@ -111,14 +135,149 @@ A full singularity isn't needed for the underlying issues to matter:
 - **Concentration of power:** if progress speeds up inside a few organizations, who oversees them?
 - **Pace:** laws and institutions adapt over years. What if the technology changes over months?
 
+## Key texts
+
+Ten texts are covered in depth. They are summed up together first, and then one at a time. The longer write-ups, with quotes, are in their own files.
+
+### All the texts in one summary
+
+The ten texts follow one idea over sixty years, from a bold claim to a question that can be measured but not yet answered. The claim is that once machines can design better machines, progress could run away from us. The question is whether AI would add research ability faster than research gets harder. The newest texts try to estimate that. Their answers range from a loop that fizzles out to a burst of several years' progress in one year, and none of them expects growth without limit.
+
+**The idea.** In 1965, [Good](good_1965.md) argued that a machine smarter than any person could design even better machines, setting off an "intelligence explosion". It would be "the last invention that man need ever make", provided that it could be kept under control [3]. In 1993, [Vinge](vinge_1993.md) made the idea famous as the Singularity, "a point where our models must be discarded and a new reality rules". AI was only one way to get there, alongside networks, close links between people and computers, and biology [2]. In 2010, [Chalmers](chalmers_2010.md) set the argument out in steps, so that critics could say which one they reject. There will be human-level AI, it will lead to AI smarter than any person, and that will lead to superintelligence, unless something gets in the way [6].
+
+**The weak link.** The argument works only if smarter machines are always better, by enough, at designing smarter machines. Chalmers calls this the "most crucial assumption" [6]. Good and Vinge mostly took it for granted. The later texts put it to the test, because improvements also get harder to find as the easy ones are used up.
+
+**What economists add.** [Aghion, Jones and Jones](aghion_et_al_2019.md) (2019) show that AI could make economic growth explode in theory, and perhaps without automating everything. But anything that stays essential and hard to improve would hold the rest back. Even a superintelligence might have modest effects if physical work couldn't keep up. And if good ideas are running out, AI "may resolve a problem with the fishermen, but it would not change what is in the pond" [11]. [Bloom and colleagues](bloom_et_al_2020.md) (2020) weren't writing about the singularity, but they measured that last problem. Keeping Moore's Law going took 18 times as much research effort in 2014 as in 1971, and the US has to double its research effort about every 13 years just to keep growth steady. The difficulty rises much faster in some fields than in others, though, and chips are one of the mildest cases [9].
+
+**The case against.** [Thorstad](thorstad_2024.md) (2024) is willing to assume that AI will approach human intelligence, but doubts that it would then keep improving itself ever faster. Good ideas run short, a single bottleneck can slow the whole process, resources and physics set limits, and intelligence grows much more slowly than the computing power behind it. A claim this extraordinary needs strong evidence, and Thorstad finds that its best-known defenders don't supply it [10].
+
+**The case that it could happen.** [Eth and Davidson](eth_davidson_2025.md) (2025) agree that improvements get harder to find, and ask how much harder. They look at software alone, with AI doing all the research and hardware frozen. The outcome depends on *r*, [explained above](#how-the-feedback-loop-works): above 1 the loop speeds up, and below 1 it fizzles out. They put *r* at about 0.5 to 2, and the chance of an explosion at 30% to 60% if nobody steps in [17]. [Davidson and Houlden](davidson_houlden_2025.md) (2025) then simulate how big it would be. They give about a 60% chance of more than three years' progress in one year, and about 20% for more than ten. Progress would slow again as software neared its limits [8].
+
+**How good the evidence is.** [Ho and Whitfill](ho_whitfill_2025.md) (2025) warn that the debate "rests on data and assumptions that are shakier than most people realize". Their own estimates of *r* run from just under 1 to about 1.9, but a common way of allowing for limited computing power would push all of them below 1. They think that experiments would now teach us more than theory or existing data can [7]. Davidson and Houlden are just as frank about their model, which they call "a back-of-the-envelope calculation" [8].
+
+**What AI researchers expect.** [Grace and colleagues](grace_et_al_2025.md) (2025) surveyed 2,778 of them in 2023. Together, the answers gave even odds that machines could do every task better and more cheaply than people by 2047. For every job, though, the date was 2116, and the authors can't explain the gap. They warn that wording alone can change an answer a great deal. On an explosion, the researchers are split: 29% found the argument likely to be right, and 47% unlikely. The typical one expects a dramatic speed-up within thirty years of human-level AI, but not within two [15].
+
+**Could people control it, or stop it?** Good first wrote that human survival depended on building such a machine soon, but by 1998 suspected that it would mean extinction instead [18]. Vinge and Chalmers both think that a superintelligence would talk its way out of any prison. They differ on whether it could be prevented in the first place. Vinge says that competition makes it unstoppable, if it is possible at all [2]. Chalmers thinks the likeliest obstacle is a choice not to go on [6], and Eth and Davidson stress that the steps toward an explosion "would all be human choices" [17].
+
+**What they advise.** Vinge hopes that people can at least shape how it starts, and suggests working on tools that amplify human minds [2]. Chalmers would give machines good values, and start them off in sealed virtual worlds [6]. Eth and Davidson want companies to measure software progress, and to agree on safeguards and a speed limit in advance, because clear warning signs may come too late [17]. Thorstad draws the opposite lesson: plans built on a coming singularity deserve less urgency [10]. In the survey, 70% of researchers wanted AI safety research to get more priority [15].
+
+**Where this leaves the question.** Nearly all the later texts allow that improvements get harder to find. The disagreement is over how fast that happens, and over how far extra AI researchers can make up for a shortage of computing power. The texts also don't all mean the same thing by an explosion. Thorstad asks whether intelligence could grow by orders of magnitude, Aghion and colleagues ask about the whole economy, and Eth and Davidson need only software that keeps doubling faster. Nor has the test come yet. The newest papers start from AI that does all AI research, and Anthropic says that no area of its research is fully autonomous [12].
+
+The [comparison page](comparison.md) sets the ten side by side in a table and points out a weak spot in each. Both that page and this summary are this project's own reading, not the authors'.
+
+### Good (1965): "Speculations Concerning the First Ultraintelligent Machine"
+
+Good's argument for an intelligence explosion takes one paragraph, [quoted above](#where-the-idea-came-from). Most of the paper is about how to build the first such machine. Good expects a very large neural network that is taught partly by reward and punishment, is fluent in ordinary language, and works with meanings, not just words.
+
+The paper calls this more likely than not before 2000. It says that such a machine would be worth a vast amount, "although the sign is uncertain".
+
+It opens with the line "The survival of man depends on the early construction of an ultraintelligent machine." By 1998, Good suspected that "survival" should be replaced by "extinction", because competition between countries would make it impossible to stop machines from taking over [18].
+
+**Full write-up:** [good_1965.md](good_1965.md)
+
+### Vinge (1993): "The Coming Technological Singularity"
+
+Vinge expects technology to create minds greater than human ones, whether through AI, networks, human-computer links or biology. Progress would then run away from us. The forecast of 2005 to 2030 rests mostly on the steady improvement of computer hardware.
+
+If this can happen at all, Vinge argues, nobody can stop it, because every step toward it brings a competitive advantage. Nor could a superhuman mind be kept safely locked up, since it would find a way to talk itself free. What people can still influence is how it begins.
+
+The second half is about **Intelligence Amplification**, which means raising human ability through better networks and interfaces. That may get there before AI does. Vinge doesn't find it clearly safer, though, and expects even the best outcome to be deeply strange.
+
+**Full write-up:** [vinge_1993.md](vinge_1993.md)
+
+### Chalmers (2010): "The Singularity: A Philosophical Analysis"
+
+Chalmers turns Good's idea into a formal argument, so that critics can say exactly which step they reject. There will be human-level AI, it will lead to AI smarter than any person, and that will lead to superintelligence, unless something prevents it. The time scale is loose: centuries for the first step, and decades for the others.
+
+The step that matters most is the proportionality thesis, [described above](#how-the-feedback-loop-works). Chalmers accepts that diminishing returns are a serious objection to it, but thinks the likeliest obstacle is that people, or the machines themselves, will choose not to go on.
+
+The rest of the paper is about living with the result. Machines should be given good values, and the first ones built in sealed virtual worlds, even though a superintelligence would find a way out. To keep up, people would probably have to move their own minds to computers. Chalmers thinks that doing this gradually would be a form of survival.
+
+**Full write-up:** [chalmers_2010.md](chalmers_2010.md)
+
+### Aghion et al. (2019): "Artificial Intelligence and Economic Growth"
+
+Three economists use models of growth to ask where AI could lead. They separate two kinds of explosion. In one, growth keeps getting faster but stays finite. In the other, it reaches infinity by a fixed date.
+
+In theory, AI could cause either. It might not even have to automate everything, if some kinds of work can stand in for others. But the authors also set out several obstacles. Some tasks may never be automated, and growth may be held back by whatever proves hardest to improve. New ideas may also get harder to find. As they put it, AI "may resolve a problem with the fishermen, but it would not change what is in the pond".
+
+The paper gives no odds. It is more useful as a list of what would have to be true.
+
+**Full write-up:** [aghion_et_al_2019.md](aghion_et_al_2019.md)
+
+### Bloom et al. (2020): "Are Ideas Getting Harder to Find?"
+
+This economics paper isn't about AI, but several of the other texts draw on it. It asks whether a given amount of research still buys as much progress as it used to. The authors look at computer chips, farming, medicine, individual firms and the whole US economy, and the answer is nearly always no.
+
+Keeping Moore's Law going took 18 times as much research effort in 2014 as in 1971. The difficulty varies a lot between fields, though, and chips turn out to be one of the mildest cases. In cancer research, ideas seem to have become easier to find for a while before they became harder.
+
+By "ideas", the authors mean percentage gains. They say that a more accurate title might be "Is Exponential Growth Getting Harder to Achieve?"
+
+**Full write-up:** [bloom_et_al_2020.md](bloom_et_al_2020.md)
+
+### Thorstad (2024): "Against the singularity hypothesis"
+
+Thorstad doesn't call an intelligence explosion impossible, and is willing to assume that AI will approach human intelligence. The doubt is whether self-improvement would then keep accelerating for long enough to leave people far behind. The paper gives five reasons for skepticism:
+
+1. Growth that fast and that lasting is an extraordinary claim, so it needs extraordinary evidence.
+2. Good ideas become harder to find once the easy ones are used up.
+3. A single bottleneck is enough to slow everything down.
+4. Resources and the laws of physics set limits.
+5. Intelligence grows more slowly than the computing power behind it.
+
+It then argues that the best-known philosophical defenses, by Chalmers and Nick Bostrom, don't overcome these. Plans built on a coming singularity, hopeful or fearful, therefore deserve less urgency.
+
+**Full write-up:** [thorstad_2024.md](thorstad_2024.md)
+
+### Eth and Davidson (2025): "Will AI R&D Automation Cause a Software Intelligence Explosion?"
+
+Eth and Davidson ask what would happen if AI could do all AI research while computer hardware stayed fixed. Better software would then mean more AI researchers, who would improve the software again.
+
+They agree that improvements get harder to find. What matters is how much harder, which they measure with the number *r* [described above](#how-the-feedback-loop-works). Past software progress suggests that *r* is about 1 to 4. Frozen hardware would limit experiments, so they lower that to about 0.5 to 2, on either side of the tipping point of 1.
+
+They put the chance of an explosion at 30% to 60%, while stressing that the data are rough. Even without one, they think there could be a year or so of progress at about the pace of 2025, starting from AI that can already do AI research. They want companies to measure software progress and agree on safeguards early, because clear warning signs may come too late.
+
+**Full write-up:** [eth_davidson_2025.md](eth_davidson_2025.md)
+
+### Davidson and Houlden (2025): "How quick and big would a software intelligence explosion be?"
+
+This follow-up to Eth and Davidson's paper asks how large an explosion would be. Davidson and Houlden simulate what happens after AI takes over all AI research, with the amount of hardware held fixed.
+
+Their best guess for *r* is 1.2, so progress would probably speed up at first, then slow as software nears its limits. They give about a 60% chance of more than three years' worth of progress in one year, and about 20% for more than ten. For scale, three years is roughly the gap between GPT-2 and ChatGPT.
+
+They describe the model as "a back-of-the-envelope calculation". It also assumes that nobody pauses to check that the AI is safe.
+
+**Full write-up:** [davidson_houlden_2025.md](davidson_houlden_2025.md)
+
+### Grace et al. (2025): "Thousands of AI Authors on the Future of AI"
+
+This is a survey, not an argument. In October 2023, Grace and colleagues asked 2,778 AI researchers when they expect machines to reach various milestones, and how they think things will turn out. The main results are [above](#what-experts-think).
+
+On an intelligence explosion, the researchers are split. They do expect a big speed-up in the end, but not a sudden one. The median respondent gave a 20% chance that technology would advance dramatically faster within two years of human-level AI, and an 80% chance within thirty.
+
+The authors are open about the limits. The wording of a question can move a date by decades, which suggests that even the averages "are not an accurate guide to the answer". They still think that AI researchers are among the best people to ask.
+
+**Full write-up:** [grace_et_al_2025.md](grace_et_al_2025.md)
+
+### Ho and Whitfill (2025): "The software intelligence explosion debate needs experiments"
+
+Ho and Whitfill look at the evidence behind estimates like Eth and Davidson's. Their article appeared in a newsletter from the research group Epoch AI.
+
+They estimate *r* themselves and get central values from just under 1 to about 1.9, with wide ranges. At face value, that makes an explosion plausible. But the data are poor. For language models alone, two ways of measuring research effort give about 1.9 and just under 1. The standard model is also being used far beyond what it was built for.
+
+The most striking result is in an appendix. Under a common assumption about how much research depends on computing power, frozen hardware would cut every estimate to about a third, which is below 1. That correction is itself a rough guess, though, so the authors call for experiments. They don't expect experiments to settle everything, but think they would now teach us more than theory or existing data can.
+
+**Full write-up:** [ho_whitfill_2025.md](ho_whitfill_2025.md)
+
 ## Key Takeaways
 
 - "The singularity" covers several separate claims, so ask which one is meant.
 - The strongest version is the intelligence explosion: AI improving AI in a runaway loop.
-- It hinges on whether improvements get easier or harder to find as you go. Current estimates can't settle that.
+- It hinges on a race. Improvements get harder to find, while better AI adds more research ability. Current estimates can't settle which wins.
+- You can doubt runaway growth, as Thorstad does, and still share Vinge's worry about minds we can't predict.
 - AI is now doing much of the hands-on work of AI research, but judgment and direction remain mostly human.
 - Between "nothing happens" and "infinite progress" lies a wide middle: a fast but limited burst.
-- Treat confident dates with suspicion, in either direction.
+- Treat confident dates with suspicion, in either direction. Even AI researchers' own forecasts can shift by decades with the wording of the question.
 
 ## Sources
 
@@ -128,23 +287,28 @@ A full singularity isn't needed for the underlying issues to matter:
 4. AI Impacts. "Kurzweil, The Singularity is Near". <https://aiimpacts.org/kurzweil-the-singularity-is-near/>
 5. Science Friday (2024). Interview with Ray Kurzweil. <https://www.sciencefriday.com/segments/ray-kurzweil-the-singularity-is-nearer-book/>
 6. Chalmers, D. J. (2010). "The Singularity: A Philosophical Analysis". *Journal of Consciousness Studies* 17. <https://consc.net/papers/singularity.pdf>
-7. Ho, A. and Whitfill, P. (2025). "The software intelligence explosion debate needs experiments". Epoch AI. <https://epochai.substack.com/p/the-software-intelligence-explosion>
+7. Ho, A. and Whitfill, P. (2025). "The software intelligence explosion debate needs experiments". Epoch AI, *Gradient Updates* newsletter. <https://epoch.ai/gradient-updates/the-software-intelligence-explosion-debate-needs-experiments>
 8. Davidson, T. and Houlden, T. (2025). "How quick and big would a software intelligence explosion be?" Forethought. <https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be>
-9. Bloom, N., Jones, C. I., Van Reenen, J. and Webb, M. (2017; published 2020). "Are Ideas Getting Harder to Find?" <https://www.nber.org/papers/w23782>
+9. Bloom, N., Jones, C. I., Van Reenen, J. and Webb, M. (2020). "Are Ideas Getting Harder to Find?" *American Economic Review* 110. <https://web.stanford.edu/~chadj/IdeaPF.pdf>
 10. Thorstad, D. (2024). "Against the singularity hypothesis". *Philosophical Studies* 182. <https://doi.org/10.1007/s11098-024-02143-5>
-11. Aghion, P., Jones, B. F. and Jones, C. I. (2019). "Artificial Intelligence and Economic Growth". <https://web.stanford.edu/~chadj/AJJ-AIandGrowth.pdf>
+11. Aghion, P., Jones, B. F. and Jones, C. I. (2019). "Artificial Intelligence and Economic Growth". In *The Economics of Artificial Intelligence: An Agenda*. <https://web.stanford.edu/~chadj/AJJ-AIandGrowth.pdf>
 12. Anthropic (21 December 2026). "How AI is changing AI research". <https://www.anthropic.com/research/ai-changing-ai-research>
 13. OpenAI (September 2026). "Research acceleration: The view inside OpenAI". <https://openai.com/index/research-acceleration-view-inside-openai/>
 14. METR (20 November 2026). "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure". <https://metr.org/blog/2026-11-20-q4-2026-capability-update/>
-15. Grace, K. et al. (2025; preprint 2024). "Thousands of AI Authors on the Future of AI". *Journal of Artificial Intelligence Research*. <https://jair.org/index.php/jair/article/view/19087>
+15. Grace, K. et al. (2025; preprint 2024). "Thousands of AI Authors on the Future of AI". *Journal of Artificial Intelligence Research* 84. <https://jair.org/index.php/jair/article/view/19087>
 16. Field, S., Douglas, R. and Krueger, D. (2026). "AI Researchers' Perspectives on Automating AI R&D and Intelligence Explosions". <https://arxiv.org/abs/2603.03338>
+17. Eth, D. and Davidson, T. (2025). "Will AI R&D Automation Cause a Software Intelligence Explosion?" Forethought. <https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion>
+18. Barrat, J. (2013). *Our Final Invention*. Excerpt: <https://gizmodo.com/why-a-superintelligent-machine-may-be-the-last-thing-we-1440091472> (Quotes Good's 1998 statement.)
+19. Grace, K. et al. (September 2026). "Advanced AI according to 1,580 researchers: uncertain, unsafe, and sooner than we thought". AI Impacts. <https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf>
+20. O'Donovan, C. et al. (March 2026). "What are AI researchers worried about?" <https://arxiv.org/abs/2603.06223>
 
 ## Further Reading
 
 Roughly in the order I'd suggest:
 
-1. **Vinge's essay [2]:** short, readable, and the source of the modern idea.
-2. **Thorstad's paper [10]:** the clearest skeptical case. Read it straight after Vinge for contrast.
-3. **Epoch AI's article [7]:** an accessible guide to what the evidence can and can't show.
-4. **Chalmers's paper [6]:** a careful step-by-step version of the argument. Sections 1 to 4 cover the core.
-5. **Nick Bostrom, *Superintelligence* (2014):** a book-length treatment of the risks and the control problem.
+1. **Vinge's essay [2]:** about 5,000 words, and the source of the modern idea. It is worth reading in full, even after the [write-up](vinge_1993.md). Section 2 of **Good's paper [3]** makes a good companion: it is about four pages long and holds the original argument.
+2. **Thorstad's paper [10]:** free to read. It makes the case against Bostrom in much more detail than the [write-up](thorstad_2024.md) does.
+3. **Eth and Davidson's paper [17]:** a good counterweight to Thorstad, and also free to read. If you go past the [write-up](eth_davidson_2025.md), use the PDF version, since some of the key numbers are in the footnotes. The follow-up by Davidson and Houlden [8] comes with an [online tool](https://thoulden.github.io/Accelerated_AI_Progress/) for trying your own numbers.
+4. **Ho and Whitfill's article [7]:** an accessible guide to what the evidence can and can't show. The [write-up](ho_whitfill_2025.md) also covers the technical appendix, which holds the most important result.
+5. **Chalmers's paper [6]:** a careful step-by-step version of the argument. Sections 1 to 4 cover the core, and the [write-up](chalmers_2010.md) covers all eleven.
+6. **Nick Bostrom, *Superintelligence* (2014):** a book-length treatment of the risks and the control problem.
