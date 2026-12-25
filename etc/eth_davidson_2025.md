@@ -74,7 +74,7 @@ Physical limits would slow it down. Nobody knows how far off they are, though, a
 It comes from Epoch AI's work on image recognition from 2012 to 2022, which used the number of researchers as a stand-in for research effort. The range is wide, from 0.8 to 2.4 (5th to 95th percentile). It suggests that each time efficiency doubled, *"the work needed to double it again likely less than doubled"*. Early analysis put language models as high or higher.
 
 2. **Other fields range from 0.8 to about 4.**
-The central estimates are 0.8 for computer chess, 1.1 for linear programming, 1.6 for reinforcement learning (AI that learns by trial and error) and 3.5 for programs that solve logic problems. The figure of about 4, for algorithms in general, should be *"taken with an especially large grain of salt"*. For comparison, computer hardware has managed about 5 to 7.
+From [another Epoch AI paper](erdil_et_al_2024.md), the central estimates are 0.8 for computer chess, 1.1 for linear programming, 1.6 for reinforcement learning (AI that learns by trial and error) and 3.5 for programs that solve logic problems. The figure of about 4, for algorithms in general, should be *"taken with an especially large grain of salt"*. For comparison, computer hardware has managed about 5 to 7.
 
 3. **The true value could be higher.**
 These figures mostly leave out two things: gains made after training, such as fine-tuning, and gains in ability. Each might raise *r* by up to two times. That takes the best guess to *"~1-4, though with high uncertainty"*.
