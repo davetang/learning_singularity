@@ -45,7 +45,7 @@
 
 # Singularity and Apptainer
 
-Learning about Singularity (the container platform and not the technological singularity).
+Learning about Singularity, the container platform and [the technological singularity](https://github.com/davetang/learning_singularity/tree/main/etc).
 
 # 1. Overview
 
