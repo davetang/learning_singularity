@@ -1,6 +1,6 @@
 # Vinge (1993): "The Coming Technological Singularity"
 
-This is a section-by-section write-up of Vernor Vinge's essay [1]. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are Vinge's. Words in *"italics and quotation marks"* are quoted directly.
+This is a section-by-section write-up of Vernor Vinge's essay [1]. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are Vinge's, apart from one note marked as this project's own. Words in *"italics and quotation marks"* are quoted directly.
 
 ## Overview
 
@@ -21,7 +21,7 @@ Progress in hardware had *"followed an amazingly steady curve in the last few de
 That includes progress in making still smarter minds, *"on a still-shorter time scale"*. The best comparison is evolution. Animals often adapt no faster than natural selection allows, but people can test ideas in their heads and *"solve many problems thousands of times faster"*. Speeding that up again would create *"a regime as radically different from our human past as we humans are from the lower animals"*.
 
 5. **The name marks the limit of prediction.**
-The Singularity is *"a point where our models must be discarded and a new reality rules"*. Vinge reads Stanislaw Ulam's account of a conversation with John von Neumann as describing fast but otherwise normal progress. Ulam's account is a paraphrase, so we don't know whether von Neumann himself used the word. For Vinge, *"the superhumanity is the essence of the Singularity"*. The statistician I. J. Good, who predicted an "intelligence explosion" in 1965, *"has captured the essence of the runaway, but does not pursue its most disturbing consequences"*. Such a machine *"would not be humankind's 'tool'"*, *"any more than humans are the tools of rabbits or robins or chimpanzees"*.
+The Singularity is *"a point where our models must be discarded and a new reality rules"*. Vinge says that John von Neumann *"even uses the term singularity"* in a conversation recalled by Stanislaw Ulam, but thinks that von Neumann meant fast but otherwise normal progress. (A note from this project: Ulam's account is a paraphrase, so we don't know whether von Neumann himself used the word.) For Vinge, *"the superhumanity is the essence of the Singularity"*. The statistician I. J. Good, who predicted an "intelligence explosion" in 1965, *"has captured the essence of the runaway, but does not pursue its most disturbing consequences"*. Such a machine *"would not be humankind's 'tool'"*, *"any more than humans are the tools of rabbits or robins or chimpanzees"*.
 
 6. **There would be signs along the way.**
 Critics of machine intelligence would *"have good press"* until hardware matched the brain. Automation would take over *"higher and higher level jobs"*, and old predictions of *"true technological unemployment"* would finally come true. Ideas would also spread faster. The time a radical one took to become commonplace had already shrunk from decades to *"more like eighteen months"*. Science fiction writers, whose job is to imagine the future in detail, had run into *"an opaque wall across the future"*.

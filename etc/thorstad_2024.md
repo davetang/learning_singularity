@@ -1,6 +1,6 @@
 # Thorstad (2024): "Against the singularity hypothesis"
 
-This is a section-by-section write-up of David Thorstad's paper [1]. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are Thorstad's, apart from one detail marked [2]. Words in *"italics and quotation marks"* are quoted directly.
+This is a section-by-section write-up of David Thorstad's paper [1]. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are Thorstad's, apart from one detail marked [2] and one note marked as this project's own. Words in *"italics and quotation marks"* are quoted directly.
 
 ## Overview
 
@@ -46,7 +46,7 @@ If nine-tenths of a process can be sped up and the rest can't, the whole can onl
 Moore's Law is running up against energy use, cost and the size of atoms. *"Any viable path to improving artificial intelligence will eventually run up against resource constraints and laws of physics in ways that are not easily surmountable."* There may be ways around them, but growth is likely to slow while they are found.
 
 5. **Thorstad argues that measured performance can grow slowly as compute rises.**
-In chess, Go, protein folding, weather prediction and oil-reservoir modeling, exponential growth in computing power brought *"merely linear gains"*. **Scaling laws**, which predict how AI models improve with more data and computing, also fall *"short not only of hyperbolic growth"* but, in their leading versions, of the proportional growth that Chalmers's argument needs. If intelligence did keep pace with hardware, computers would have become *"33 million times more intelligent"* between 1972 and 2022. The conclusion depends on the performance scale. If performance grows only with the logarithm of compute, exponential performance gains require faster-than-exponential compute growth. With a sublinear power law, exponential compute growth still yields exponential performance growth, at a lower rate. *"And hyperbolic growth? Don't ask."*
+In chess, Go, protein folding, weather prediction and oil-reservoir modeling, exponential growth in computing power brought *"merely linear gains"*. **Scaling laws**, which predict how AI models improve with more data and computing, also fall *"short not only of hyperbolic growth"* but, in their leading versions, of the proportional growth that Chalmers's argument needs. If intelligence did keep pace with hardware, computers would have become *"33 million times more intelligent"* between 1972 and 2022. If intelligence instead grows more slowly than computing power, Thorstad says, then exponential growth in intelligence would need faster-than-exponential growth in computing power. *"And hyperbolic growth? Don't ask."* (A note from this project: that holds if performance grows only with the logarithm of computing power, as in the five examples above. If it follows a power law, as scaling laws suggest for a model's errors, exponential growth in computing power still brings exponential gains, at a lower rate.)
 
 ## The observational argument
 

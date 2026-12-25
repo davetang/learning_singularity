@@ -57,7 +57,7 @@ None of these methods assumes that progress will speed up further.
 Going back to the pace before October 2025 would give December 2028.
 
 4. **The loop probably isn't feeding itself yet.**
-One section works out whether each gain is large enough to bring about a bigger one, with no added staff or computers. The author's guess is that the strength is *"probably approaching 1. Probably a bit less right now"*. On four of five sets of assumptions, it passes that point between August 2027 and September 2028. On the fifth, it never does.
+One section works out whether each gain is large enough to bring about a bigger one, with no added staff or computers. That takes a strength above 1. The author's guess is that it is *"probably approaching 1. Probably a bit less right now"*. On four of five sets of assumptions, it passes 1 between about December 2026 and October 2027 (going by the chart). On paper, progress then reaches infinity between August 2027 and September 2028. On the fifth, it never passes 1.
 
 5. **The full model gives earlier dates.**
 The authors kept only those runs of their model that match METR's figures. In these, the superhuman researcher typically arrives between February and April 2027. They think that this is a few months too early.

@@ -27,8 +27,8 @@ Automation and falling prices pull in opposite directions, and which one wins de
 
 ## Artificial intelligence in the idea production function
 
-1. **Automating part of research gives a one-off boost.**
-Suppose AI takes over some research tasks and then goes no further. Research is still held back by the tasks that need people. In most cases, that lifts the economy to a higher level but *"leaves the long-run growth rate of the economy unchanged"*.
+1. **Automating part of research may give only a one-off boost.**
+Suppose AI takes over some research tasks and then goes no further. If research tasks can't easily stand in for one another, research is still held back by the ones that need people. That lifts the economy to a higher level but usually *"leaves the long-run growth rate of the economy unchanged"*. If they can stand in for one another more easily, even a single step of automation can raise growth for good.
 
 2. **Automating more and more of it can raise growth for good.**
 If AI keeps taking over research tasks, people can concentrate on the shrinking number that are left. *"[E]ven with a constant number of researchers"*, research effort on each remaining task keeps growing. Growth might then no longer depend on a growing population.

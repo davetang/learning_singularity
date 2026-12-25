@@ -51,7 +51,7 @@ Speed per dollar *"doubled every three years between 1910 and 1950, doubled ever
 It *"will die a dignified death no later than the year 2019"*. Chips built in three dimensions, or some other method, should then take over.
 
 4. **Resources won't run out this century.**
-Critics compare such trends to rabbits in Australia, which multiply until the food is gone. Kurzweil replies that the resources behind technology *"are relatively unbounded"*, because each stage supplies better tools for the next. Physical limits are real, but won't matter for *"a couple of centuries"*.
+Critics compare such trends to rabbits in Australia, which multiply until the food is gone. Kurzweil replies that the resources behind technology *"are relatively unbounded"*, because each stage supplies better tools for the next. Physical limits are real, but Kurzweil doesn't expect to get close to them this century, though they *"will become an issue within a couple of centuries"*.
 
 ## Other technologies, and the growth of computation
 
