@@ -20,10 +20,10 @@ It *"has the unusual goal of stating a worldview rather than defending a proposi
 A new AI method is only the first step. Someone has to build a product with it, and then people have to change how they work. *"There are speed limits at each stage."*
 
 2. **Risky uses spread slowly.**
-In areas such as medicine and criminal justice, most systems still use statistical methods that are decades old. A hospital tool for predicting blood infections looked accurate in testing, but missed two thirds of cases in real use.
+In areas such as medicine and criminal justice, most systems still use statistical methods that are decades old. Epic's sepsis prediction tool performed worse in [an external validation study](https://pubmed.ncbi.nlm.nih.gov/34152373/) than in internal testing. At the threshold studied, it missed about two thirds of patients with sepsis.
 
 3. **People and organizations take time to change.**
-In August 2024, 40% of US adults used generative AI, but for only 0.5% to 3.5% of working hours. Electric power took nearly 40 years to show up in productivity, because factories had to be redesigned around it. *"Diffusion occurs over decades, not years."*
+In an [August 2024 survey](https://www.stlouisfed.org/on-the-economy/2024/sep/rapid-adoption-generative-ai/), 39.4% of Americans aged 18 to 64 reported having used generative AI at work or outside work. The researchers estimated that generative AI assisted with 0.5% to 3.5% of all US work hours. Electric power took nearly 40 years to show up in productivity, because factories had to be redesigned around it. *"Diffusion occurs over decades, not years."*
 
 4. **The real world limits how fast AI can learn.**
 A program can master chess in hours by playing itself. Self-driving cars took more than 20 years, because mistakes on the road cost lives. New knowledge about medicine or society often needs experiments on people, and *"[s]ocieties probably will not (and should not) allow the rapid scaling of experiments"*.
@@ -57,7 +57,7 @@ There are many ways to do this short of approving every decision, including audi
 ## Part III: Risks
 
 1. **Races to cut corners are an old problem.**
-They have happened in mining, food and aviation, and regulation fixed them. Among makers of self-driving cars, the ones with better safety records have done better.
+They have happened in mining, food and aviation, and regulation has helped curb them. Among makers of self-driving cars, the ones with better safety records have done better.
 
 2. **Misuse is best stopped outside the AI.**
 A model asked to write a persuasive email *"has no way of knowing whether it is being used for marketing or phishing"*. Better defenses against fraud and hacking work whether or not AI is involved.

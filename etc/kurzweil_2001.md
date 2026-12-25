@@ -12,7 +12,7 @@ Most people expect the future to change at the pace they are used to. Kurzweil a
 A short stretch of a rising curve looks like a straight line, so even experts assume that today's pace will continue. Kurzweil calls this the *"intuitive linear"* view. The result is that people *"overestimate what can be achieved in the short term"* and *"underestimate what can be achieved in the long term"*.
 
 2. **The pace itself is speeding up.**
-*"[W]e're doubling the rate of progress every decade"*. A century of progress at the rate of 2001 would therefore take only 25 years.
+*"[W]e're doubling the rate of progress every decade"*. Kurzweil estimates that a century of progress at the rate of 2001 would take only 25 years. As a check, if the rate doubled exactly every decade, progress over *T* years would equal 10(2^(*T*/10) − 1)/ln(2) years at the initial rate. That gives about 67 years of progress in 25 years and 14,760 in a century. His figures are rough projections.
 
 ## The law of accelerating returns
 
@@ -59,7 +59,7 @@ Critics compare such trends to rabbits in Australia, which multiply until the fo
 The essay shows charts for DNA sequencing, computer memory, communications, the internet and the shrinking size of devices.
 
 2. **The model assumes that power brings knowledge.**
-In a sidebar, computing power rises in step with knowledge about how to build computers, and knowledge grows in step with computing power. That gives exponential growth. Adding spending that grows exponentially as well gives double exponential growth. (A note from this project: the working contains a slip. The formula it ends with grows more slowly than a double exponential. Solving the equations it starts from does give one, so the conclusion follows, but only if spending keeps growing exponentially.)
+In a sidebar, computing power per dollar is proportional to knowledge about building computers. The rate at which knowledge grows is proportional to the total computing power in use. That gives exponential growth. Adding spending that grows exponentially as well gives double exponential growth. (A mathematical check by this project follows. The printed expression simplifies to a constant times exp(*a* × *t*²). The integral for knowledge also omits an initial stock, so taken literally it gives zero at all times. With positive initial knowledge and spending proportional to exp(*g t*), *g* > 0, the model gives d*W*/d*t* = *k* exp(*g t*) *W* for a positive constant *k*. Its solution *W*(*t*) = *W*(0) exp((*k*/*g*)(exp(*g t*) − 1)) does grow double exponentially.)
 
 3. **It gives dates for matching the brain.**
 Kurzweil puts the brain at 20 million billion calculations per second. A thousand dollars should buy that much *"around the year 2023"*, and enough to match all human brains around 2049. An error of even a thousand-fold in the size of the brain would delay this by only about nine years.

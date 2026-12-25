@@ -1,17 +1,17 @@
 # Imas and Garicano (2026): "Are we approaching an intelligence explosion?"
 
-This is a section-by-section write-up of an article by the economists Alex Imas and Luis Garicano, published in their newsletter *Ghosts of Electricity* [1]. It first appeared on 13 November 2026, and was heavily revised on 2 December. The authors plan to keep updating it, so the figures here may change. This write-up uses the December version and its online appendix. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are the authors'. Words in *"italics and quotation marks"* are quoted directly. This write-up was produced by Claude, which is made by Anthropic, the company whose progress is being measured. The authors also used Claude, among other AI systems, to help write the appendix.
+This is a section-by-section write-up of an article by the economists Alex Imas and Luis Garicano, published in their newsletter *Ghosts of Electricity* [1]. It first appeared on 13 November 2026, and was heavily revised on 2 December. The authors plan to keep updating it, so the figures here may change. This write-up uses the December version and its online appendix. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are the authors'. Words in *"italics and quotation marks"* are quoted directly. The original draft was produced by Claude, which is made by Anthropic, the company whose progress is being measured. In the appendix, Imas and Garicano credit Gemini Carbon, Fable 5.2 and Astra with help on the calculations, derivations and writing. OpenAI's Codex reviewed and edited this summary.
 
 ## Overview
 
-[METR](metr_2026.md) found that Anthropic's models have been improving about twice as fast since October 2025. Imas and Garicano ask what that cost. Spending on research grew about sixfold over the same period, so each dollar now buys less progress. An explosion needs the opposite. They conclude that ideas are still getting harder to find, and that we aren't in the middle of an explosion, though one may be coming. In December they softened one important point. Whether spending explains nearly all of the speed-up, or less than a third of it, depends on a starting figure that nobody knows for sure. They expect data from 2027 to settle it.
+[METR](metr_2026.md) estimated that Anthropic's models have been improving about twice as fast on well-specified tasks since October 2025. Imas and Garicano ask what that cost. Spending on research grew about sixfold over the same period, so each dollar now buys less progress. In their simplest model, this weighs against an explosion. Their more general model also allows AI to increase research effort directly. They conclude that ideas are still getting harder to find, and that we aren't in the middle of an explosion, though one may be coming. In December they softened one important point. Whether spending explains nearly all of the speed-up, or less than a third of it, depends on a starting figure that nobody knows for sure. They expect data from 2027 to settle it.
 
 ## Summary of our updated views
 
 1. **The main finding holds, but others depend on a guess.**
 The model needs a figure for how much research lay behind Anthropic's early work. Tom Davidson suggested using what the company itself had spent by 2024, about $0.6 billion. The authors think that this is too low, because it treats earlier breakthroughs by others as free. With any starting figure, ideas are getting harder to find. But *"the conclusion that there is no post October 2025 speedup beyond what spending explains is indeed sensitive to that starting value"*.
 
-2. **The extra effort came from computers, not people.**
+2. **Faster growth in inputs came mainly from capital.**
 Anthropic hired at the same rate before and after October 2025. *"Virtually all of the acceleration came from capital."*
 
 3. **"Not yet" doesn't mean "no".**
@@ -62,10 +62,10 @@ This is the main addition from December.
 If AI does research, better AI also means more research effort. When that boost is large enough, *"progress explodes even when ideas are getting harder to find"*.
 
 2. **Each doubling of effort has bought two to three doublings of ability.**
-Ability here means the length of task that AI can complete. The loop takes off if each doubling of ability in turn adds 26% to 38% to research effort. If AI can supply workers but not computers, the bar is much higher.
+Ability here means the length of task that AI can complete. Depending on the fit, the loop takes off if the increase in research effort per doubling of ability exceeds a threshold of 26% to 38%. That range assumes about five index points per doubling of task length. If AI provides only labor and compute stays fixed, the required increase in labor is about 74% to 100% per doubling.
 
 3. **There is little sign of that so far.**
-Using the authors' own starting figure of $2.1 billion, the boost comes out at 1% to 3%. Using Anthropic's spending, there is *"some sign that AI is contributing to its own research input"*. One calculation in the appendix gives a 9% chance that the feedback is already strong enough for an explosion.
+Using the authors' own starting figure of $2.1 billion, the boost comes out at 1% to 3%. Using Anthropic's own pre-2024 spending instead, they find *"some sign that AI is contributing to its own research input"*. In a separate check that resamples test scores within METR's uncertainty intervals, 9% of the estimates meet the feedback threshold (appendix F8).
 
 ## 4. Lessons from organizational economics
 
@@ -75,7 +75,7 @@ Garicano's earlier work suggests why returns fall. Organizations solve the commo
 ## 5. Looking forward towards 2027
 
 1. **There is a clear test.**
-By late 2026, Anthropic had spent so much that the disputed starting figure hardly matters. What counts is how many points its models gain on Anthropic's test index each time total research spending doubles.
+By late 2026, Anthropic had spent so much that the disputed starting figure hardly matters. They compare the change in Anthropic's version of the Epoch Capabilities Index (AECI) with each doubling of cumulative research spending.
 
    | Points per doubling in 2027 | What it would mean |
    |---|---|

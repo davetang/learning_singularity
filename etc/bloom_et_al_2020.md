@@ -31,17 +31,17 @@ Research effort has grown 23-fold since then, while growth in the economy's over
 Perhaps the economy just keeps adding new products, and research on each one is as productive as ever. In that case, *"aggregation masks the true constancy of research productivity at the micro level"*. To rule this out, the paper looks at separate products and firms.
 
 2. **Research is counted in people, not dollars.**
-Spending is divided by the wages of skilled workers to give an *"'effective' number of researchers"*. Ideas per dollar would fall even if researchers were as productive as ever, because their wages rise.
+Where the authors use spending data, they divide spending by the wages of skilled workers to give an *"'effective' number of researchers"*. Ideas per dollar would fall even if researchers were as productive as ever, because their wages rise.
 
 ## Moore's Law
 
 1. **Eighteen times the effort buys the same growth.**
-The number of transistors on a chip has grown by about 35% a year since 1971, while the research behind it has grown 18-fold. If researchers were as productive as before, that growth rate would have risen 18-fold too. Instead, *"it is around 18 times harder today to generate the exponential growth behind Moore's Law than it was in 1971"*. Even on the most cautious way of counting, the fall is 8-fold.
+For 1971–2014 the authors model transistor counts as doubling every two years. That implies a continuous growth rate of ln(2)/2 ≈ 35% per year, equivalent to a compound annual increase of about 41%. Estimated research effort rose more than 18-fold. If researchers were as productive as before, that growth rate would have risen 18-fold too. Instead, *"it is around 18 times harder today to generate the exponential growth behind Moore's Law than it was in 1971"*. Even on the most cautious way of counting, the fall is 8-fold.
 
 ## Agricultural crop yields
 
 1. **Crops show the same pattern.**
-Yields of corn, soybeans, cotton and wheat have grown by about 1.5% a year, while research on them has grown much faster. Research productivity *"has fallen sharply for agricultural yields"*, by about 4% to 6% a year. The one exception is cotton, where it rose slightly on the broader of two measures.
+From 1969 to 2009, research productivity for seed improvements fell by 3.4% to 9.9% a year across corn, soybeans, cotton and wheat. Including crop protection changes the estimates. Productivity then fell by 3.3% to 6.2% a year for wheat, soybeans and corn, while rising 1.3% a year for cotton.
 
 ## Mortality and life expectancy
 

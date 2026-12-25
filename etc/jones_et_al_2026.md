@@ -1,10 +1,10 @@
 # Jones et al. (2026): "Recursive Self-Improvement and the Pace of AI Progress"
 
-This is a section-by-section write-up of a paper by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory [1]. Two of them also wrote [Aghion, Jones and Jones's paper](aghion_et_al_2019.md), and Charles Jones co-wrote [Bloom and colleagues' paper](bloom_et_al_2020.md). All but Tonetti work at Anthropic, which published the paper. It says that the views are the authors' own, and *"do not necessarily represent the views of Anthropic"*. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are the authors', apart from one note marked as this project's own. Words in *"italics and quotation marks"* are quoted directly. This write-up was produced by Claude, which is made by Anthropic.
+This is a section-by-section write-up of a paper by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory [1]. Two of them also wrote [Aghion, Jones and Jones's paper](aghion_et_al_2019.md), and Charles Jones co-wrote [Bloom and colleagues' paper](bloom_et_al_2020.md). All but Tonetti work at Anthropic, which published the paper. It says that the views are the authors' own, and *"do not necessarily represent the views of Anthropic"*. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are the authors', apart from one note marked as this project's own. Words in *"italics and quotation marks"* are quoted directly. The original draft was produced by Claude, which is made by Anthropic. OpenAI's Codex reviewed and edited this summary.
 
 ## Overview
 
-Anthropic's models have been improving about twice as fast since October 2025. Is that the start of an explosion, or a move to a new steady pace? The authors fit an economic model to the data and find that it can't yet tell the two apart. But they argue that the difference may matter less than it seems, because progress over the next few years looks very fast either way. In 69% of the cases they try, AI passes a level far beyond today's by the end of 2028. They stress that this is a share of their scenarios, not a probability.
+Anthropic's combined test score has risen about twice as fast since October 2025. Is that the start of an explosion, or a move to a new steady pace? The authors fit an economic model to the data and find that it can't yet tell the two apart. But they argue that the difference may matter less than it seems, because progress over the next few years looks very fast either way. In 69% of the cases they try, AI passes a level far beyond today's by the end of 2028. They stress that this is a share of their scenarios, not a probability.
 
 ## Introduction
 
@@ -12,10 +12,10 @@ Anthropic's models have been improving about twice as fast since October 2025. I
 The measure is the **AECI**, Anthropic's version of an index that combines many AI tests into one score. It rose by about 15 points a year before October 2025 and by 32 points a year since then. In December 2026 it stood at about 186.
 
 2. **Four things decide what happens next.**
-They are how much extra research effort helps at any one time, how quickly ideas get harder to find, how much of the research AI has taken over, and how far the hardest tasks hold everything back. If the feedback from AI outweighs the rising difficulty, *"there is an intelligence explosion"*. If not, progress settles down, possibly at a much faster pace than today's.
+They are how much extra research effort helps at any one time, how quickly ideas get harder to find, how sensitive research output is to compute as AI takes over tasks, and how far the hardest tasks hold everything back. If the feedback from AI outweighs the rising difficulty, *"there is an intelligence explosion"*. If not, progress settles down, possibly at a much faster pace than today's.
 
 3. **Most scenarios reach a very high level by 2028.**
-The authors take a score of 300 as their marker. That is at least as far above today's best AI as today's best is above GPT-2, *"a 2019 model that could barely string together a few coherent sentences"*. By the end of 2028, 69% of 216 cases pass it. *"The bands and percentages in Figure 2 reflect our grid of parameter values and are not probabilities."*
+The authors take a score of 300 as their marker. They estimate that the gap from 186 to 300 is at least as large as the gap from GPT-2 to 186. GPT-2 predates the index, so they infer the comparison from task lengths. They describe GPT-2 as *"a 2019 model that could barely string together a few coherent sentences"*. By the end of 2028, 69% of 216 cases pass it. *"The bands and percentages in Figure 2 reflect our grid of parameter values and are not probabilities."*
 
 4. **AI can speed things up before it takes over.**
 When AI helps with some tasks, researchers can spend more time on the parts that hold the work back. *"Progress can accelerate well before all research tasks are performed autonomously."*
@@ -43,7 +43,7 @@ The simplest description, one change of pace in October 2025, *"fits best"*. It 
 Computing power is growing about 5-fold a year, and the number of researchers about 2-fold. If extra effort brings large returns, that growth is more than enough to explain the speed-up, and there is no explosion. If extra effort brings small returns, the rest must come from AI's feedback. In the paper's main examples of that case, the index goes to infinity in 2028 or 2029.
 
 3. **The marker is passed soon either way.**
-If computing power keeps a steady share of research, a score of 300 comes between November 2027 and February 2030. *"In some ways, the distinction between a takeoff and a transition is misleading."*
+If the sensitivity of research output to computing power stays constant, a score of 300 comes between November 2027 and February 2030. *"In some ways, the distinction between a takeoff and a transition is misleading."*
 
 ## A rising compute elasticity
 
@@ -61,12 +61,12 @@ In three examples with a few slow tasks, the long-run pace ends up about the sam
 ## Pacing the frontier
 
 1. **Freezing staff and computers may not be enough.**
-A freeze from January 2027 *"can postpone an explosion but cannot prevent one"*. In the explosive cases, it delays a score of 300 by only about three months. Actually stopping an explosion would mean shrinking both, year after year.
+A freeze from January 2027 *"can postpone an explosion but cannot prevent one"*. In the explosive cases, it delays a score of 300 by only about three months. The authors also model a cut of half followed by annual reductions. A sufficiently steep decline can prevent an explosion in their example.
 
 2. **Waiting to use new models works better in the explosive cases.**
-Suppose that each new model had to wait before it could be used for AI research. A one-month wait gives the same delay as a permanent freeze, because it *"works precisely by tempering the feedback"*. If there is no explosion, the freeze works much better. *"Because we do not know which case we are in, the two policies may be useful together."*
+Suppose that each new model had to wait before it could be used for AI research. Across the explosive cases, a one-month wait gives the same median delay to 300 as a permanent freeze, because it *"works precisely by tempering the feedback"*. If there is no explosion, the freeze works much better. *"Because we do not know which case we are in, the two policies may be useful together."*
 
-   | Policy, from January 2027 | Cases reaching 300 by the end of 2028 | Typical delay |
+   | Policy, from January 2027 | Cases reaching 300 by the end of 2028 | Median delay to 300 |
    |---|---|---|
    | No change | 69% | – |
    | Wait 3 months to use new models | 39% | 9 months |
@@ -76,7 +76,7 @@ Suppose that each new model had to wait before it could be used for AI research.
 ## Robustness to AECI measurement
 
 1. **The result is sensitive to the data.**
-The change of pace is estimated at 2.1 times, with a likely range of 1.7 to 2.6. At the low end, only 39% of cases reach 300 by the end of 2028. At the high end, 96% do.
+The change of pace is estimated at 2.1 times, with a 95% confidence interval of 1.7 to 2.6. At the low end, only 39% of cases reach 300 by the end of 2028. At the high end, 96% do.
 
 ## Conclusion
 
@@ -87,7 +87,7 @@ The index might mislead, since progress *"may be much easier in verifiable domai
 If nobody slows progress further, they see *"a better than even chance that by the end of 2028, AI will be vastly more capable than the best humans at most cognitive tasks"*. They call this a *"subjective guess"*.
 
 3. **Anthropic has begun to slow down a little.**
-It says that it has delayed training its next major model by at least six weeks. It will also try a 14-day wait before using new models for research on making AI more capable.
+It says that it has delayed pretraining its next frontier model by at least six weeks. It will also try a 14-day wait before using new models for research on making AI more capable.
 
 ## Appendices
 

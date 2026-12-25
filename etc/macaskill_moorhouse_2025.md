@@ -25,16 +25,16 @@ The authors aren't saying that rapid progress would be bad overall, only that *"
 ## The intelligence explosion and beyond
 
 1. **AI's research effort is growing far faster than ours.**
-The number of human researchers grows by about 4% a year. The thinking done by AI has been growing about 25-fold a year, as models get more efficient and computers more plentiful. So it is growing *"more than 500x faster"*.
+The number of human researchers grows by about 4% a year. The authors estimate the growth in potential AI research effort from two trends. Effective training compute was growing about tenfold a year and compute for running models about 2.5-fold. Multiplying the two gives a proxy growing about 25-fold a year. The authors compare annual percentage increases of 2,400% and 4%, a ratio of 600. Their phrase *"more than 500x faster"* refers to this ratio. The proxy is an estimate of potential effort.
 
 2. **AI could match human researchers before long.**
 The authors expect this *"within the next two decades"*, and perhaps well within one. They base that largely on fast-rising test scores, while granting that *"benchmarks are not the real world"*.
 
 3. **A runaway loop in software isn't needed.**
-They put the chance that AI improving its own software would lead to speeding-up progress at *"roughly even"*. But their argument doesn't rest on it. Even in their cautious case, with no such loop and no more growth in the size of training runs, AI's research effort grows 10 million-fold in the ten years after it matches ours.
+They put the chance that AI improving its own software would lead to speeding-up progress at *"roughly even"*. But their argument doesn't rest on it. In one conservative calculation they assume effective AI research effort grows fivefold each year after it matches human effort. That compounds to roughly 10 million times as much effort after ten years. Their moderate scenario on pages 17–18 also allows training runs to grow and gives a higher figure.
 
 4. **That would be more than enough.**
-Ideas get harder to find, and researchers duplicate each other's work. Allowing for both, the authors estimate that a century of progress in a decade needs about 600 times as much research effort. Their cautious case would give over three hundred years' worth.
+Ideas get harder to find, and researchers duplicate each other's work. Allowing for both, the authors estimate that a century of progress in a decade needs about 600 times as much research effort by the end of the decade if much of the increase comes at the start. With a smooth increase, they estimate roughly one doubling a year, or about 1,000 times the initial effort after ten years. Their cautious case would give over three hundred years' worth.
 
 5. **Experiments would slow things down, but not enough.**
 Research also needs laboratories, equipment and time. To allow for that, the authors raise the bar from about 1,000 times as much effort to 10,000. They argue that fields such as mathematics and computer science could race ahead, and that AI would plan experiments far better. They still find a century in a decade *"more likely than not"*.

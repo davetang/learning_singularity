@@ -25,7 +25,7 @@ Hardware probably wouldn't stay fixed, so an explosion may be more likely than t
 ## Improvements in AI software are already driving fast AI progress
 
 1. **Software efficiency doubles about every six months.**
-A doubling means getting the same result from half the computing power. Estimates vary: 9 to 16 months for image recognition, about 8 months for training language models, and about 3.6 months for the cost of running them. The authors settle on *"every ~6 months, with substantial uncertainty"*. That is faster than Moore's Law, under which the number of transistors on a chip doubles about every two years.
+A doubling means getting the same result from half the computing power. Estimates vary: 9 to 16 months for image recognition, about 8 months for training language models, and about 3.6 months for a doubling in tokens per dollar at comparable performance. That last figure also reflects falling hardware costs and profit margins. The authors settle on *"every ~6 months, with substantial uncertainty"*. That is faster than Moore's Law, under which the number of transistors on a chip doubles about every two years.
 
 2. **New abilities matter more, but are harder to measure.**
 Software also brings *"qualitatively new capabilities, which are much more important than pure efficiency gains"*. There is no obvious way to put a number on a change like turning GPT-3.5 into ChatGPT.
@@ -104,7 +104,7 @@ Some improvements need no retraining. Efficiency gains could also go partly into
 ## Bringing it all together
 
 1. **The authors put the odds at 30% to 60%.**
-If hardware were frozen and people didn't step in, an explosion would be *"at least decently likely"*, *"though we can't be confident either way"*. The percentages appear only in a footnote, with a warning that the authors *"don't want readers to anchor too strongly on the exact probability"*. Since hardware probably won't be frozen, the chance of some kind of intelligence explosion should be higher still.
+If hardware were frozen and people didn't step in, an explosion would be *"at least decently likely"*, *"though we can't be confident either way"*. The percentages appear in footnote 44, with a warning that the authors *"don't want readers to anchor too strongly on the exact probability"*. Since hardware probably won't be frozen, the chance of some kind of intelligence explosion should be higher still.
 
 2. **Both outcomes could be fast.**
 In an explosion, AI software might soon double *"every few days or faster"*. In a fizzle, there could still be *"a year or so"* of progress at something like the overall pace of 2025, starting from AI that can already do AI research. Any plan to pause AI around that point should allow for this.
@@ -130,4 +130,4 @@ It assumes that each doubling of total research produces a fixed number of softw
 
 ## Source
 
-1. Eth, D. and Davidson, T. (26 March 2025). "Will AI R&D Automation Cause a Software Intelligence Explosion?" Forethought. <https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion> (The footnotes, including the one with the probability, are easiest to read in the PDF linked from that page.)
+1. Eth, D. and Davidson, T. (26 March 2025). "Will AI R&D Automation Cause a Software Intelligence Explosion?" Forethought. <https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion> (See [footnote 44 in the PDF](https://assets.ctfassets.net/4owxfjx3z3if/fhpiLyj9NhRytma5CZZV9/bca339985b94234bc10f3f4470df5b0d/SIE_Paper_V8.1-FT.pdf) for the probability estimate.)

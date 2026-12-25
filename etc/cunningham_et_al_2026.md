@@ -4,7 +4,7 @@ This is a section-by-section write-up of a paper by nine researchers, led by Tom
 
 ## Overview
 
-When AI helps to build better AI, does the process feed itself, or does it depend on people adding ever more staff and computers? The authors break the loop into separate links and ask how strong each one is. Multiplied together, the links must be strong enough for each gain to bring about a bigger one. Their rough answer is that the loop isn't there yet. Each step up in AI's ability would have to raise research output by at least 15%, and it has been raising it by about 9% at most. But that figure seems to be growing, and most of the numbers needed for a firm answer have never been published.
+When AI helps to build better AI, does the process feed itself, or does it depend on people adding ever more staff and computers? The authors break the loop into separate links and ask how strong each one is. Multiplied together, the links must be strong enough for each gain to bring about a bigger one. Their rough answer is that the loop isn't there yet. On their assumptions, each additional point on the Epoch Capabilities Index would have to raise AI research productivity by about 15%. A calculation based on staff self-reports suggests roughly 9%. That estimate may be high, but the effect could be growing, and most of the numbers needed for a firm answer have never been published.
 
 ## Introduction
 
@@ -33,7 +33,7 @@ Better AI brings in more revenue, which pays for more computing power, data and 
 
 ## Data relevant to RSI
 
-1. **Three numbers would settle it.**
+1. **Three numbers determine the outcome in the simple model.**
 They are the returns to research, how much a gain in AI's ability adds to research effort, and how much better algorithms add to AI's ability. Tracking their product over time, to see when it might pass 1, *"is arguably the most important empirical exercise"* in the whole question.
 
 2. **The second number is almost unknown.**
@@ -45,7 +45,7 @@ Much of the paper is a list of what they could publish. The most useful items ar
 ## Discussion
 
 1. **The loop is below the line, on a rough estimate.**
-The authors take the returns to research as 1, and measure ability with the **Epoch Capabilities Index**, a score that combines many AI tests. On those figures, the loop sustains itself if one extra point on the index raises research productivity by at least 15%. For scale, Claude Opus 4.8 scores one point more than Claude Opus 4.7.
+The authors take the returns to research as 1, and measure ability with the **Epoch Capabilities Index**, a score that combines many AI tests. The authors approximate the threshold as a 15% increase in effective research effort per extra index point. More precisely, the required increase in log effort exceeds 1/6.5 ≈ 0.154 per point, equivalent to an increase of about 17% if the slope is constant over that point. For scale, Claude Opus 4.8 scores one point more than Claude Opus 4.7.
 
 2. **Even a generous figure falls short.**
 Engineers at Anthropic said that AI made them 4 times as productive. That is *"very likely to be an overestimate, but even if it were true it would imply a 9% increase in productivity per unit"*.
@@ -59,7 +59,7 @@ In favor, OpenAI said that the share of its research computing used for AI codin
 5. **Politics could stop it too.**
 In the US, at least 20 data center projects were canceled in the first three months of 2026 because of local opposition. *"Even if a self-sustaining acceleration is technically plausible, political and social barriers could stop it in its tracks."*
 
-6. **Speed itself would cause harm.**
+6. **Rapid progress could make adjustment harder.**
 Compared with gradual progress, a rapid burst would leave less time for workers to adjust, for laws to catch up and for safeguards to be put in place. It could also open up large gaps in power between companies and between countries.
 
 ## Appendices

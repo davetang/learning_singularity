@@ -1,6 +1,6 @@
 # Nordhaus (2015): "Are We Approaching an Economic Singularity?"
 
-This is a section-by-section write-up of a paper by the economist William D. Nordhaus [1]. It uses the free 2015 version. The paper was published in a journal in 2021 [2], but that version couldn't be downloaded, so its figures may differ from those here. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are Nordhaus's. Words in *"italics and quotation marks"* are quoted directly.
+This is a section-by-section write-up of a paper by the economist William D. Nordhaus [1]. It uses the 2015 working paper, also available [from the NBER](https://www.nber.org/system/files/working_papers/w21547/w21547.pdf). The 2021 journal version [2] may differ. It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are Nordhaus's. Words in *"italics and quotation marks"* are quoted directly.
 
 ## Overview
 
@@ -64,7 +64,7 @@ The table shows all seven tests, including the one above.
    | Wages rise ever faster | No | – |
 
 2. **Even the two positive signs are weak.**
-Capital's share of income has been rising by about half a percentage point a year since 2000. But the reasons aren't well understood, and it may have nothing to do with computers. Nordhaus counts the Singularity as growth of more than 20% a year. At the current trend, that *"will not be reached until 2100"*, give or take 20 years.
+Capital's share of income has been rising by about half a percentage point a year since 2000. But the reasons aren't well understood, and it may have nothing to do with computers. In his simulation, annual output growth passes 20% when capital's share passes 80%. Extrapolating the historical trend in that share puts the crossing around 2100, give or take 20 years depending on the sample period.
 
 3. **The most useful tests don't depend on good price data.**
 The shares of income and of capital are *"largely immune to measurement problems"*.
@@ -78,7 +78,7 @@ The energy needed for a calculation has fallen about ten-trillion-fold since the
 If machines replace unskilled workers, inequality would grow *"with a vengeance"*. If they replace doctors and professors first, workers would become more equal.
 
 3. **Bad measurement can't explain the missing growth.**
-Free online services are worth something that the statistics miss. Counting them would add only about 0.04% a year to productivity growth.
+Free online services are worth something that the statistics miss. In an illustrative calculation assuming zero unmeasured value in 1995, counting them would add about 0.04 percentage points to annual productivity growth.
 
 4. **Ownership would decide who benefits.**
 If all income went to the owners of capital, the result would depend on politics, taxes and inheritance. *"Fortunately, the euthanasia of the laboring classes is far off and will flash sufficient warning signals"*.

@@ -4,7 +4,7 @@ This is a section-by-section write-up of an article by Anson Ho and Parker Whitf
 
 ## Overview
 
-Could AI that improves AI set off a runaway burst of progress through better software alone? Experts disagree, and Ho and Whitfill argue that this is because the evidence is poor. Their own estimates of the key number, *r*, mostly land above the tipping point of 1, but with wide ranges and shaky data behind them. An appendix shows that one standard way of allowing for limited computing power would push every estimate below 1. They conclude that the field has got most of what it can from theory and existing data, and now needs experiments.
+Could AI that improves AI set off a runaway burst of progress through better software alone? Experts disagree, and Ho and Whitfill argue that this is because the evidence is poor. Their own estimates of the key number, *r*, mostly land above the tipping point of 1, but with wide ranges and shaky data behind them. An appendix shows that one standard way of allowing for limited computing power would push every central estimate below 1. They conclude that the field has got most of what it can from theory and existing data, and now needs experiments.
 
 ## Introduction
 
@@ -17,7 +17,7 @@ An explosion could leave economic and military power *"much more concentrated in
 ## Flawed data
 
 1. **The debate turns on one number.**
-Earlier studies use the **Jones model**, borrowed from economics, which describes how research effort turns into results. Its key number is ***r***, the returns to research. If doubling the effort doubles the efficiency of software, *r* is 1. If it quadruples it, *r* is 2. Above 1 comes *"the positive feedback loop where smarter AIs recursively build smarter AIs"*, and below 1 the loop fizzles out.
+Earlier studies use the **Jones model**, borrowed from economics, which describes how research effort turns into results. Its key number is ***r***, the returns to research. On a steady growth path, *r* is the ratio of the growth rate of software efficiency to that of research inputs. If inputs double while efficiency quadruples, *r* is 2. Above 1 comes *"the positive feedback loop where smarter AIs recursively build smarter AIs"*, and below 1 the loop fizzles out.
 
 2. **At face value, an explosion looks plausible.**
 The authors estimate *r* for image recognition, game-playing AI and language models. The results *"straddle the key threshold of r = 1"*. Taken as they are, an explosion *"seems quite plausible"*, or is at least *"hard to rule out"*.
@@ -66,7 +66,7 @@ The central estimates, with 90% ranges, are 1.26 for image recognition (0.73 to 
 ## Appendix C: Proxy 2. Some function of cognitive labor and experimental compute
 
 1. **Measuring effort inside a lab gives a lower answer.**
-Paper counts may be *"a poor proxy"*, because they miss the many people who train models. The second approach uses OpenAI's spending on computing and its staff numbers from 2022 to 2025. For language models, that puts *r* just under 1, about half the first estimate. (The article shows this only in a chart. Its figures work out at about 0.96.) This method needs its own assumption, *"that software efficiency has grown at a constant rate"*.
+Paper counts may be *"a poor proxy"*, because they miss the many people who train models. The second approach uses OpenAI's spending on computing and its staff numbers from 2022 to 2025. For language models, that puts *r* just under 1, about half the first estimate. Using the rates and compute share in Appendix C gives 1.1 / (0.67 × 1.3 + 0.33 × 0.85) ≈ 0.96. This method needs its own assumption, *"that software efficiency has grown at a constant rate"*.
 
 ## Appendix D: Compute bottlenecks
 
@@ -74,7 +74,7 @@ Paper counts may be *"a poor proxy"*, because they miss the many people who trai
 If research can't keep growing without more computing power, that *"breaks the argument for an intelligence explosion no matter what value"* *r* takes. A milder and more standard assumption is that extra researchers can partly make up for the shortage. The authors put computing at about two thirds of research spending. On that basis, all their estimates of *r* *"should be cut by a factor of three, which puts them all below 1"*.
 
 2. **The size of the cut is a rough guess.**
-It assumes competitive markets, and rests mainly on OpenAI's budget for 2024. *"We guess the compute share is about 0.59 to 0.75"*, and that share *"is not necessarily constant over time"*.
+Dividing by three takes the language-model point estimate to 0.63, but its 90% range still extends to about 1.07. The adjustment assumes competitive markets and rests mainly on OpenAI's budget for 2024. *"We guess the compute share is about 0.59 to 0.75"*, and that share *"is not necessarily constant over time"*.
 
 ## Appendix E: Parallelizability in the Jones model
 

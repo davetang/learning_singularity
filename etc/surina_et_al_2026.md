@@ -1,10 +1,10 @@
 # Surina et al. (2026): "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?"
 
-This is a section-by-section write-up of a paper by Anja Surina, Thomas Foster, Louis Kirsch and Edward Hughes, of the company Inherent Laboratories [1]. (Surina is also at the Swiss university EPFL.) It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are the authors'. Words in *"italics and quotation marks"* are quoted directly. Two of the five AI models tested were made by Anthropic, which also makes Claude, the AI that produced this write-up.
+This is a section-by-section write-up of a paper by Anja Surina, Thomas Foster, Louis Kirsch and Edward Hughes, of the company Inherent Laboratories [1]. (Surina is also at the Swiss university EPFL.) It goes with [The Technological Singularity](README.md). A separate page [compares it with the other texts](comparison.md) and points out a weak spot in each. The claims below are the authors'. Words in *"italics and quotation marks"* are quoted directly. Two of the five AI models tested were made by Anthropic, which also makes Claude, the AI that drafted this summary. OpenAI's Codex reviewed and edited it.
 
 ## Overview
 
-An intelligence explosion needs more than AI that gets better. It needs AI that gets better at making itself better. The authors test for this directly, in a small and controlled setting. They let AI agents rewrite their own code, then compare each rewritten agent with the original at the job of improving others. The rewritten agents did better at their tasks. But they were not consistently better at improving, even though they had been selected for it. They did use fewer steps to get there. The authors stress that the test was narrow, and that this doesn't show stronger forms of self-improvement to be impossible.
+One proposed route to an intelligence explosion involves AI getting better at improving itself. The authors test for this directly, in a small and controlled setting. They let AI agents rewrite their own code, then compare each rewritten agent with the original at the job of improving others. The rewritten agents did better at their tasks. But they were not consistently better at improving, even though they had been selected for it. They generally generated fewer tokens per edit. The authors stress that the test was narrow, and that this doesn't show stronger forms of self-improvement to be impossible.
 
 ## Introduction
 
@@ -25,7 +25,7 @@ An index that blends many tests could rise quickly because AI gets better at cod
 ## Method
 
 1. **Two editors are given the same job.**
-The original agent and a rewritten one each edit a copy of the same target. The difference in the results is called the **editor advantage**. Because the target is the same, any difference must come from the editors.
+The original agent and a rewritten one each edit a copy of the same target. The difference in the results is called the **editor advantage**. Holding the target fixed removes one source of bias. Individual runs can still differ by chance.
 
 2. **Only the surrounding code can change.**
 An agent is an AI model plus a **harness**: the prompts, tools and code that run it. The agents could rewrite the harness, but the model itself stayed fixed.
@@ -35,8 +35,8 @@ Agents were chosen to continue partly for how well they did their tasks, and par
 
 ## Results
 
-1. **Every model improved its scores.**
-The authors tried five AI models as editors, on programming exercises, command-line tasks and puzzle games. All of them produced better agents than they started with, and stronger models produced larger gains.
+1. **Every model improved its validation scores.**
+The authors tried five AI models as editors, on programming exercises, command-line tasks and puzzle games. All five improved validation performance, and stronger models produced larger gains.
 
 2. **The improved agents weren't reliably better at improving.**
 The rewritten editors came out slightly ahead in most cases, but the differences *"vary across models and benchmarks and are not uniformly distinguishable from zero"*. This was true *"[d]espite explicit selection for editor advantage"*.
@@ -45,7 +45,7 @@ The rewritten editors came out slightly ahead in most cases, but the differences
 They mostly wrote less text per edit, *"suggesting gains in efficiency rather than edit quality"*. They had built useful tools, such as programs to analyze logs and check for errors. But these mainly sped up what the original agent could already do.
 
 4. **An earlier success mostly disappears.**
-A previous study, called Hyperagents, reported that agents did become better improvers. The authors repeated part of it and got the same gap. Then they added one sentence, telling the original agent where to find past results. That *"substantially narrows the gap"*, and a fuller prompt closed it. Much of the reported gain came from information that the original agent could have been given at the start.
+A previous study, called Hyperagents, reported that agents did become better improvers. The authors repeated part of it and got the same gap. Then they added one sentence, telling the original agent where to find past results. That *"substantially narrows the gap"*, and a fuller prompt brought the median scores close together. Much of the reported gain came from information that the original agent could have been given at the start.
 
 ## Discussion and conclusion
 
@@ -68,7 +68,7 @@ The finding *"should neither be read as evidence that broader forms of self-impr
 
 ## Appendices
 
-1. **Agents were kept from cheating.**
+1. **The grading code was protected.**
 They couldn't edit the code that graded them. Otherwise, an agent *"could raise its reward by changing how it is graded, lift its own time limits, or stop the experiment altogether"*.
 
 ## Source

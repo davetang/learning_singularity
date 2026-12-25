@@ -4,7 +4,7 @@ This is a section-by-section write-up of a paper by Ege Erdil, Tamay Besiroglu a
 
 ## Overview
 
-If research effort doubles, how much more progress do we get? Much of the debate about an intelligence explosion rests on the answer. This paper is about how to measure it, and how badly it can go wrong. The authors apply better statistical methods to computer chess, four other kinds of software and the US economy. Most of their central estimates for software are above the level at which progress could feed on itself, but the ranges are wide. For the US economy, they find surprisingly little evidence that counting researchers explains growth at all.
+If research effort doubles, how much more progress do we get? Much of the debate about an intelligence explosion rests on the answer. This paper is about how to measure it, and how badly it can go wrong. The authors apply better statistical methods to computer chess, four other kinds of software and the US economy. Most of their central estimates for software exceed 1, the tipping point in some models of automated research, but the ranges are wide. For the US economy, they find surprisingly little evidence that counting researchers explains growth at all.
 
 ## Introduction and background
 
@@ -28,7 +28,7 @@ They *"appear largely intractable with current techniques"*. The authors try to 
 ## Estimation strategies
 
 1. **The simple method is quick but risky.**
-Most studies divide the growth rate of progress by the growth rate of effort. This works if both have been growing steadily, but it can mislead when they haven't.
+The shortcut divides the growth rate of the measured output, such as software efficiency, by the growth rate of research inputs. This works if both have been growing steadily, but it can mislead when they haven't.
 
 2. **Better methods need more data, or some assumptions.**
 With plenty of data, the authors fit a model that allows for random ups and downs and sudden jumps. With little data, they start from a very broad guess and let the evidence narrow it.
@@ -42,7 +42,7 @@ In [Bloom and colleagues'](bloom_et_al_2020.md) data on the US, research effort 
 The authors get an *r* of about 0.25, close to Bloom and colleagues' figure of about 0.32. But the data *"only provides weak evidence that their input measure influences their output measure at all"*. Anyone who believes that more researchers have driven US growth *"must believe it for independent reasons"*.
 
 2. **The best data are for chess, and *r* comes out below 1.**
-Stockfish is a free chess program with detailed records of its progress and of the tests run on it. The estimate is 0.83. The simple method gives 2.4, *"almost three times larger"*. The authors call this a good example of how that method can mislead.
+Stockfish is a free chess program with detailed records of its progress and of the tests run on it. The estimate is 0.825, rounded to 0.83 below, with a bootstrap standard error of 0.15. The simple method gives 2.4, *"almost three times larger"*. The authors call this a good example of how that method can mislead.
 
 3. **Other software mostly comes out above 1, with wide ranges.**
 Here the data are so thin that each estimate rests on one measured rate of progress.
@@ -55,7 +55,7 @@ Here the data are so thin that each estimate rests on one measured rate of progr
    | Programs that solve logic problems | 3.5 | 1.3 to 6.9 |
    | Linear programming (planning and scheduling problems) | 1.1 | 0.2 to 3.1 |
 
-   (The range for chess is worked out here from the paper's margin of error.)
+   (The chess interval uses a normal approximation, 0.825 ± 1.645 × 0.15, based on the bootstrap standard error in Table 4. The other rows show posterior medians and central 90% credible intervals from Table 8. The authors use counts of distinct authors in OpenAlex as a proxy for effort in those four fields.)
 
 4. **The ranges are narrower than the real uncertainty.**
 They assume that the model is right. *"If the model itself is wrong or misspecified, the conclusions of the Bayesian method are of little value"*.

@@ -12,7 +12,7 @@ This is a section-by-section write-up of a report by Eliezer Yudkowsky, publishe
 The report calls this **returns on cognitive reinvestment**. It means *"the ability to invest more computing power, faster computers, or improved cognitive algorithms to yield cognitive labor which produces larger brains, faster brains, or better mind designs"*.
 
 2. **A nuclear reactor shows why one number matters.**
-In 1942, Enrico Fermi's team set off the first human-made chain reaction. What counted was the average number of new neutrons that each neutron led to. Above 1, the reaction grows by itself. Theirs was 1.0006, and it doubled every two minutes. It was that gentle only because some of the neutrons arrive late. If all of them had acted at once, it would have doubled every tenth of a second. Yudkowsky uses this only to explain the idea: *"No argument by analogy is intended"*.
+In 1942, Enrico Fermi's team set off the first controlled, self-sustaining nuclear chain reaction. What counted was the average number of new neutrons that each neutron led to. Above 1, the reaction grows by itself. Their multiplication factor was 1.0006. Neutron intensity doubled every two minutes. It was that gentle only because some of the neutrons arrive late. If all of them had acted at once, it would have doubled every tenth of a second. Yudkowsky uses this only to explain the idea: *"No argument by analogy is intended"*.
 
 3. **There are three possible outcomes.**
 The report calls the number *k*.
@@ -49,7 +49,7 @@ A **hard takeoff** is a very fast explosion. The main evidence for it is that *"
 Yudkowsky expects *"a 'bottleneck or breakthrough' dichotomy"*. An AI that improves itself slowly and steadily would be rare, and would be on its way to an explosion.
 
 3. **Better design beats more of the same.**
-Human brains are only about four times the size of a chimpanzee's, so most of the difference must lie in how they work. Yudkowsky ranks the options as *"quantity < (size, speed) < quality"*.
+Yudkowsky cites a roughly fourfold difference in cortical volume between humans and chimpanzees. He argues that differences in the way our brains work help explain the much larger gap he sees in practical accomplishments. Yudkowsky ranks the options as *"quantity < (size, speed) < quality"*.
 
 4. **The big gains may not all be behind us.**
 Perhaps humans pulled ahead because of one-time steps, such as language, that can't be repeated. Yudkowsky accepts that there were such steps, but is *"extremely skeptical that all the big thresholds are already in our past and none lie in our future"*.

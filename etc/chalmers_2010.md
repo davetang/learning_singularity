@@ -20,7 +20,7 @@ Academics may have been put off by its *"highly speculative flavor"*. But a sing
 ## The argument for a singularity
 
 1. **The argument has three steps.**
-**AI** here means intelligence at human level or above. **AI+** is smarter than the smartest human, and **AI++**, or superintelligence, is as far beyond that person as they are beyond a mouse. The claims are that there will be AI, that AI will lead to AI+, and that AI+ will lead to AI++. Each holds only *"absent defeaters"*, meaning unless something such as a disaster or a deliberate ban prevents it. The timing is loose: *"'before long' means 'within centuries'"* for the first step, and decades for the others.
+**AI** here means intelligence at human level or above. **AI+** is smarter than the smartest human, and **AI++**, or superintelligence, is at least as far beyond that person as they are beyond a mouse. The claims are that there will be AI, that AI will lead to AI+, and that AI+ will lead to AI++. Each holds only *"absent defeaters"*, meaning unless something such as a disaster or a deliberate ban prevents it. The timing is loose: *"'before long' means 'within centuries'"* for the first step, and decades for the others.
 
 2. **Software is the bottleneck, not hardware.**
 Forecasts based on hardware trends are a poor guide, because *"we have to find the right algorithms, and no-one has come close to finding them yet"*. Writing in 2010, Chalmers *"would be surprised if there were human-level AI within the next three decades"*, but thinks it more likely than not before 2100.
@@ -37,7 +37,7 @@ Most ways of building AI can be improved, for example with a better learning alg
 ## The intelligence explosion without intelligence
 
 1. **The argument doesn't need a single thing called intelligence.**
-Many people doubt that intelligence is one quantity that can be measured. All the argument needs is *"a self-amplifying cognitive capacity"*: some ability, such as programming, where having more of it means being better at building systems that have it too. Any other ability that goes along with it would then grow as well.
+Many people doubt that intelligence is one quantity that can be measured. All the argument needs is *"a self-amplifying cognitive capacity"*: some ability, such as programming, where having more of it means being better at building systems that have it too. For an ability we care about to grow with it, the connection between the two must persist through the successive improvements.
 
 2. **What explodes depends on what goes along with what.**
 What matters to us is particular abilities: *"the capacity to do science, to do philosophy, to create weapons, to take over the world, to bring about world peace, to be happy"*. Most of these don't amplify themselves, so they would explode only if they were tied to something that does. That is easier to believe of science than of happiness.

@@ -12,7 +12,7 @@ What could AI do to economic growth? The authors treat it as the latest step in 
 Automation has driven growth *"[f]rom the spinning jenny to the steam engine to electricity to computer chips"*. AI may extend it to skilled work, such as legal services, radiology and some kinds of lab research.
 
 2. **Growth is limited by the hardest parts.**
-When one part of the economy becomes very productive, its products get cheap and it shrinks as a share of the total. The slow parts come to dominate, which economists call **Baumol's cost disease**. So growth may be held back *"not by what we do well but rather by what is essential and yet hard to improve"*. The same effect *"can prevent explosive growth"*.
+When inputs are hard to substitute for one another, productivity gains in one sector can lower its prices so much that its share of spending shrinks. The slow parts come to dominate, which economists call **Baumol's cost disease**. So growth may be held back *"not by what we do well but rather by what is essential and yet hard to improve"*. The same effect *"can prevent explosive growth"*.
 
 ## Artificial intelligence and automation of production
 
@@ -39,10 +39,10 @@ If AI keeps taking over research tasks, people can concentrate on the shrinking 
 In a **Type I** explosion, growth keeps getting faster but is finite at any moment. In a **Type II** explosion, *"infinite output is achieved in finite time"*. The authors think that Vinge predicts the second kind and Kurzweil the first.
 
 2. **Automating everything could set one off.**
-If AI did all the work of producing goods, growth would keep getting faster. If it did all the research, the result could be *"a mathematical singularity"*, with incomes heading to infinity by a fixed date.
+In the authors' first example, fully automated goods production combined with continuing technological progress makes growth accelerate. If it did all the research, the result could be *"a mathematical singularity"*, with incomes heading to infinity by a fixed date.
 
 3. **It might not take full automation, or superintelligence.**
-If some tasks can partly stand in for others, automating enough of them could be sufficient. In that sense, *"the singularity might not even require full automation"*. Nor does it need an AI that improves itself.
+In the Cobb–Douglas example, the elasticity of substitution is 1 and automating enough tasks can suffice. With an elasticity below 1, the remaining human tasks eventually constrain growth. In that sense, *"the singularity might not even require full automation"*. Nor does it need an AI that improves itself.
 
 4. **A superintelligence might not transform the economy.**
 Thinking alone doesn't make or move things. If physical work is essential, an intelligence explosion might have only *"modest effects directly on the goods production channel"*. It would matter far more if the AI could also find ways to improve physical work quickly.

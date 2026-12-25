@@ -23,7 +23,7 @@ The starting point is **ASARA**, or *"AI Systems for AI R&D Automation"*. Here t
 The first is how much faster progress is on the day that ASARA arrives. The second is whether it then speeds up or slows down *"as AI progress feeds back on itself"*. The third is how far software can improve before it reaches its limits.
 
 3. **Three years of progress is a lot.**
-It took about three years to get from GPT-2 to ChatGPT, and another three to get from GPT-3.5 to o3. Starting from AI that already matches top experts at AI research, a jump of that size would produce AI that is *"significantly superhuman in many broad domains"*. On one estimate, six years' worth would turn 30,000 expert-level AIs into *"30 million superintelligent AI researchers"*, each thinking 120 times faster than a person.
+The authors use the jumps from GPT-2 to ChatGPT and from GPT-3.5 to o3 as rough illustrations of three years of progress each. Starting from AI that already matches top experts at AI research, a jump of that size would produce AI that is *"significantly superhuman in many broad domains"*. On one estimate, six years' worth would turn 30,000 expert-level AIs into *"30 million superintelligent AI researchers"*, each thinking 120 times faster than a person.
 
 ## Relation to previous work
 
@@ -69,7 +69,7 @@ The authors compare AI with the human brain, which learns using far less computi
 ## Results
 
 1. **Three years in one is likely, and ten is not.**
-The model was run many times, with inputs picked at random from their ranges. Three or more years of progress fitted into one year in 57% of runs, and into four months in 41%. For ten or more years, the figures were 18% and 12%. The authors warn that *"at most one significant figure should be taken seriously"*.
+The authors used log-uniform distributions for initial speed-up, returns and the effect of parallel work. They sampled the remaining years of progress uniformly between 6 and 16. They look for any qualifying window after deployment, assuming that software accounts for half of recent AI progress. Ten years of software progress therefore count as five years of overall AI progress. Three or more years of progress fitted into one year in 57% of runs, and into four months in 41%. For ten or more years, the figures were 18% and 12%. The authors warn that *"at most one significant figure should be taken seriously"*.
 
 2. **Thirty times faster would take a new kind of AI.**
 The main lesson is that *"averaged over one year, AI progress could easily be >3X faster, could potentially be >10X faster, but won't be 30X faster absent a major paradigm shift"*.
@@ -88,7 +88,7 @@ In reality, computing power would probably keep growing, which would add to prog
 ## Appendices
 
 1. **Two variations point the same way.**
-If each new generation of AI has to be trained from scratch, the results *"do not change significantly"*. If AI's help grows gradually over five years, and isn't switched on all at once, the chance of ten years' progress in one rises to 32%.
+If each new generation of AI has to be trained from scratch, the results *"do not change significantly"*. In a variant where AI's help builds over five years, 32% of runs fit ten years of progress into one. This variant also assumes higher returns and more room for software to improve, so the increase cannot be attributed to gradual deployment alone.
 
 2. **The way *r* falls is also a guess.**
 The model lowers *r* by the same amount each time software doubles. *"This assumption could easily be very wrong in either direction."*

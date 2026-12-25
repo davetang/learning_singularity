@@ -23,7 +23,7 @@ It names a quantity, says that quantity *"will experience accelerated growth"*, 
 For the sake of argument, the paper grants that general intelligence is a sound concept and that AI *"may meaningfully approach human intelligence"*. Its doubts are about *"ambitious growth assumptions"*.
 
 3. **Ordinary exponential growth is often too slow.**
-At 2% a year, a thousandfold gain in intelligence would take *"almost 350 years"*. Most versions therefore assume something faster, usually **hyperbolic growth**, which heads to infinity by a fixed date. In Bostrom's model, intelligence *"doubles in 7.5 months, grows a thousandfold within 17.9 months, and approaches infinity at 18 months"*.
+At 2% a year, a thousandfold gain in intelligence would take *"almost 350 years"*. Most versions therefore assume something faster, usually **hyperbolic growth**, which heads to infinity by a fixed date. In the particular example Thorstad gives of Bostrom's model, intelligence *"doubles in 7.5 months, grows a thousandfold within 17.9 months, and approaches infinity at 18 months"*.
 
 4. **The growth also has to last.**
 Fast growth often levels off. World population rose from 1.6 billion in 1900 to 4 billion in 1975, and one famous model implied *"an infinite population by 2026"*. (That 1960 paper was titled "Doomsday: Friday, 13 November, A.D. 2026" [2]. The day has passed.) A 2019 United Nations projection instead has population flattening out at around 11 billion by 2100. Showing that AI is improving quickly today isn't enough, because *"rapid growth rates often calm over time"*.
@@ -37,7 +37,7 @@ Most advocates have in mind a machine *"several orders of magnitude more intelli
 The aim is not to show that an explosion is *"physically impossible"* but to *"place a burden on advocates"*. It isn't enough for them to show that such growth is possible, that nothing rules it out, or that *"a few suggestive considerations"* support it.
 
 2. **Good ideas become harder to find.**
-Research is like fishing in a pond, where the easy fish are caught first. US drug approvals per billion dollars of research, adjusted for inflation, fell from over forty in the 1950s to less than one in the 2000s. Farm research spending in developed countries rose by over 60% from 1971 to 1991, while growth in crop yields fell by 15%. Keeping up Moore's Law (the doubling of chip density about every two years) from 1971 to 2014 meant overcoming *"an eighteen-fold drop in semiconductor research productivity"*, a figure from [Bloom and colleagues](bloom_et_al_2020.md). Handing the work to AI doesn't escape this, because running out of easy discoveries is *"a feature of problems, not agents"*. It may not matter for *"a hop, skip or a jump beyond current knowledge"*, but over many rounds of self-improvement even a small drag *"would become very large"*.
+Research is like fishing in a pond, where the easy fish are caught first. US drug approvals per billion dollars of research, adjusted for inflation, fell from over forty in the 1950s to less than one in the 2000s. Farm research spending in developed countries rose by over 60% from 1971 to 1991, while growth in crop yields fell by 15%. Keeping up Moore's Law (a doubling of transistor count per chip roughly every two years) from 1971 to 2014 meant overcoming *"an eighteen-fold drop in semiconductor research productivity"*, a figure from [Bloom and colleagues](bloom_et_al_2020.md). Handing the work to AI doesn't escape this, because running out of easy discoveries is *"a feature of problems, not agents"*. It may not matter for *"a hop, skip or a jump beyond current knowledge"*, but over many rounds of self-improvement even a small drag *"would become very large"*.
 
 3. **One bottleneck is enough.**
 If nine-tenths of a process can be sped up and the rest can't, the whole can only become ten times faster. Thorstad credits this line of argument to [Aghion and colleagues](aghion_et_al_2019.md). Better hardware requires *"mining key materials, constructing manufacturing plants, building capital equipment, and generating and distributing large amounts of energy"*. If even one of these resists, *"the whole system of recursive self-improvement may be delayed"*.
@@ -45,8 +45,8 @@ If nine-tenths of a process can be sped up and the rest can't, the whole can onl
 4. **Resources and physics push back.**
 Moore's Law is running up against energy use, cost and the size of atoms. *"Any viable path to improving artificial intelligence will eventually run up against resource constraints and laws of physics in ways that are not easily surmountable."* There may be ways around them, but growth is likely to slow while they are found.
 
-5. **Each gain in intelligence takes far more computing power.**
-In chess, Go, protein folding, weather prediction and oil-reservoir modeling, exponential growth in computing power brought *"merely linear gains"*. **Scaling laws**, which predict how AI models improve with more data and computing, also fall *"short not only of hyperbolic growth"* but, in their leading versions, of the proportional growth that Chalmers's argument needs. If intelligence did keep pace with hardware, computers would have become *"33 million times more intelligent"* between 1972 and 2022. If it doesn't, then exponential growth in intelligence needs even faster growth in computing power. *"And hyperbolic growth? Don't ask."*
+5. **Thorstad argues that measured performance can grow slowly as compute rises.**
+In chess, Go, protein folding, weather prediction and oil-reservoir modeling, exponential growth in computing power brought *"merely linear gains"*. **Scaling laws**, which predict how AI models improve with more data and computing, also fall *"short not only of hyperbolic growth"* but, in their leading versions, of the proportional growth that Chalmers's argument needs. If intelligence did keep pace with hardware, computers would have become *"33 million times more intelligent"* between 1972 and 2022. The conclusion depends on the performance scale. If performance grows only with the logarithm of compute, exponential performance gains require faster-than-exponential compute growth. With a sublinear power law, exponential compute growth still yields exponential performance growth, at a lower rate. *"And hyperbolic growth? Don't ask."*
 
 ## The observational argument
 
@@ -54,7 +54,7 @@ In chess, Go, protein folding, weather prediction and oil-reservoir modeling, ex
 The rule is the **proportionality thesis**: that *"increases in intelligence always lead to proportionate increases in the ability to design intelligent systems"*. (The README explains [why it matters](README.md#how-the-feedback-loop-works).) The evidence is a comparison between Alan Turing and an average person: a fairly small difference in ability, but the difference between designing a computer and designing nothing important. That is *"a single observational data point"* used *"to defend the proportionality thesis across the board"*.
 
 2. **One moment can't prove lasting growth.**
-The argument is *"local rather than global"*. The thesis may have held at some point. What skeptics deny is that it *"will continue to hold through long processes of recursive self-improvement"*. The example also comes from *"the very early history of computing"*, before the easy gains were likely to have been used up.
+The argument is *"local rather than global"*. The thesis may have held at some point. What skeptics deny is that it *"will continue to hold through long processes of recursive self-improvement"*. The example concerns Turing and early computers. It tells us little about what happens once the easy gains are gone.
 
 3. **Intelligence and design skill aren't the same thing.**
 The argument *"equivocates between intelligence and design capacities"*. It would be hard to deny that many of Turing's contemporaries were *"more intelligent than Turing, but much less capable of designing intelligent systems"*.
@@ -89,5 +89,5 @@ Attempts to make the case without a singularity are *"in general to be commended
 
 ## Sources
 
-1. Thorstad, D. (2024). "Against the singularity hypothesis". *Philosophical Studies* 182, 1627–1651. <https://doi.org/10.1007/s11098-024-02143-5>
+1. Thorstad, D. (online 2024, journal issue 2025). "Against the singularity hypothesis". *Philosophical Studies* 182, 1627–1651. <https://doi.org/10.1007/s11098-024-02143-5> ([Author manuscript](https://philpapers.org/archive/THOATS-5.pdf))
 2. von Foerster, H., Mora, P. M. and Amiot, L. W. (1960). "Doomsday: Friday, 13 November, A.D. 2026". *Science* 132, 1291–1295. <https://doi.org/10.1126/science.132.3436.1291> (Cited for its title.)
